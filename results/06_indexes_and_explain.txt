@@ -1,0 +1,86 @@
+1) Removing performance indexes (unique indexes stay) and warming the cache
+2) Measuring WITHOUT indexes
+3) Creating indexes
+   orders.ix_orders_customer_date               {"customerId":1,"placedAt":-1}               My Orders page (newest first)
+   orders.ix_orders_status_date_total           {"status":1,"placedAt":1,"totals.grandTotal":1} Admin order queue + COVERED monthly sales report
+   orders.ix_orders_item_product_date           {"items.productId":1,"placedAt":-1}          Sales history of one product (multikey on embedded items)
+   products.ix_products_category_price          {"categoryPath":1,"price":1}                 Category pages sorted by price (multikey on path)
+   products.ix_products_specs                   {"specs.k":1,"specs.v":1}                    Filter by any specification (attribute pattern)
+   products.ix_products_text                    {"name":"text","brand":"text","tags":"text"} Search box
+   reviews.ix_reviews_product_date              {"productId":1,"createdAt":-1}               Reviews tab of a product page
+   stock_movements.ix_movements_product_date    {"productId":1,"at":-1}                      Stock ledger of one product
+   built in 1351 ms
+4) Measuring WITH indexes
+
+====================================================================================================================
+RESULTS  (docs/keys from explain("executionStats"); time = median of 9 runs)
+====================================================================================================================
+ID  | Query                                            | Returned | Docs examined | Keys examined | Time          | Faster
+----+--------------------------------------------------+----------+---------------+---------------+---------------+-------
+P1  | My orders: busiest customer, newest first        | 31       | 60,002 -> 31  | 0 -> 31       | 39 -> 2 ms    | 19.5x 
+P2  | Admin queue: Pending orders, oldest first        | 227      | 60,002 -> 227 | 0 -> 227      | 50 -> 8 ms    | 6.3x  
+P3  | Orders with best-seller in last 90 days          | 37       | 60,002 -> 37  | 0 -> 37       | 65 -> 3 ms    | 21.7x 
+P4  | Monthly delivered revenue 2026 (aggregate)       | 12       | 60,002 -> 0   | 0 -> 28,706   | 159 -> 130 ms | 1.2x  
+P5  | Electronics 20k–80k, cheapest 20                 | 20       | 2,502 -> 20   | 0 -> 20       | 4 -> 2 ms     | 2.0x  
+P6  | Spec filter: RAM ≥ 8 GB AND storage ≥ 256 GB     | 100      | 2,502 -> 115  | 0 -> 115      | 5 -> 3 ms     | 1.7x  
+P7  | Product page: 10 newest reviews                  | 10       | 70 -> 10      | 70 -> 10      | 2 -> 1 ms     | 2.0x  
+P8  | Stock ledger: 20 latest movements of best-seller | 20       | 122,327 -> 20 | 0 -> 20       | 71 -> 1 ms    | 71.0x 
+P9  | COVERED: order dates of busiest customer         | 31       | 60,002 -> 0   | 0 -> 31       | 45 -> 2 ms    | 22.5x 
+P10 | Search 'wireless earbuds' ($regex → $text)       | 56       | 2,502 -> 75   | 0 -> 131      | 7 -> 3 ms     | 2.3x  
+
+Plans (before  =>  after):
+  P1   SORT <- COLLSCAN
+       => FETCH <- IXSCAN(ix_orders_customer_date)
+  P2   SORT <- COLLSCAN
+       => FETCH <- IXSCAN(ix_orders_status_date_total)
+  P3   SORT <- COLLSCAN
+       => FETCH <- IXSCAN(ix_orders_item_product_date)
+  P4   GROUP <- COLLSCAN
+       => GROUP <- IXSCAN(ix_orders_status_date_total)
+  P5   SORT <- COLLSCAN
+       => LIMIT <- FETCH <- IXSCAN(ix_products_category_price)
+  P6   COLLSCAN
+       => FETCH <- IXSCAN(ix_products_specs)
+  P7   SORT <- FETCH <- IXSCAN(uq_review_product_customer)
+       => LIMIT <- FETCH <- IXSCAN(ix_reviews_product_date)
+  P8   SORT <- COLLSCAN
+       => LIMIT <- FETCH <- IXSCAN(ix_movements_product_date)
+  P9   SORT <- PROJECTION_SIMPLE <- COLLSCAN
+       => PROJECTION_COVERED <- IXSCAN(ix_orders_customer_date)
+  P10  COLLSCAN
+       => TEXT_MATCH(ix_products_text) <- FETCH <- OR <- IXSCAN(ix_products_text) <- IXSCAN(ix_products_text)
+
+======================================================================
+INDEX SIZE (the storage cost of indexing)
+======================================================================
+  orders           data  44795 KB   indexes   5092 KB
+  products         data   1616 KB   indexes    404 KB
+  reviews          data   5799 KB   indexes   1000 KB
+  stock_movements  data  17151 KB   indexes   3328 KB
+  customers        data   4127 KB   indexes    464 KB
+
+======================================================================
+INDEX TUNING — making the yearly sales report (P4) fast
+======================================================================
+  no index (COLLSCAN)                 : docs 60,002   128 ms
+  {status, placedAt}                  : docs 28,706   150 ms   GROUP <- FETCH <- IXSCAN(tmp_status_date_only)
+  {status, placedAt, grandTotal} used : docs      0   132 ms   GROUP <- IXSCAN(ix_orders_status_date_total)
+  daily_sales summary ($merge)        : docs    350     7 ms   same totals as P4: true
+  (daily_sales is rebuilt nightly in 316 ms; 715 days stored)
+
+======================================================================
+DESIGN TEST 1 — order lines EMBEDDED vs a separate order_items collection
+======================================================================
+  Task: load the 1,000 latest delivered orders with every line item (warehouse dispatch screen).
+  Embedded items (chosen)          : 19 ms — 1 query
+  order_items + $lookup            : 36 ms — 1 extra index lookup per order, and 105,386 extra documents to store
+
+======================================================================
+DESIGN TEST 2 — 3 newest reviews EMBEDDED in product (subset pattern) vs $lookup
+======================================================================
+  Task: open the 300 most-reviewed product pages one after another (up to 70 reviews each):
+  recentReviews embedded (chosen)  : 359 ms for 300 pages — 1 read per page
+  $lookup into reviews             : 474 ms for 300 pages — a second collection read on every page view
+  All reviews stay in `reviews` (unbounded); only 3 are copied, so the product document stays small.
+
+Saved to perf_results (and results/performance.json when run from the project folder).

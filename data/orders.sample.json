@@ -1,0 +1,4191 @@
+[
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309252"
+    },
+    "orderNo": "ORD-2025-000001",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee306f4c"
+    },
+    "customer": {
+      "name": "Zainab Khan",
+      "email": "zainab.khan5534@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308cf9"
+        },
+        "sku": "SKU-GR-11131",
+        "name": "Guard Cooking Oil 5L Edge",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "1250"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "2500"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089d7"
+        },
+        "sku": "SKU-GR-10329",
+        "name": "Lays Nimko Pro",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "450"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "450"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2950"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "3200"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 734, Street 15, Cantt",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735689612927"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735966812927"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735966812927"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309254"
+    },
+    "orderNo": "ORD-2025-000002",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305c01"
+    },
+    "customer": {
+      "name": "Areeba Raza",
+      "email": "areeba.raza595@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308dd3"
+        },
+        "sku": "SKU-GR-11349",
+        "name": "Candyland Nimko S 95",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "670"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "670"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "670"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "920"
+      }
+    },
+    "shippingAddress": {
+      "line1": "Office 5, Kohinoor City",
+      "city": "Rawalpindi",
+      "province": "Punjab",
+      "postalCode": "46000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735690010345"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735880810345"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735880810345"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309255"
+    },
+    "orderNo": "ORD-2025-000003",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee306bfd"
+    },
+    "customer": {
+      "name": "Iqra Gill",
+      "email": "iqra.gill4687@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089f6"
+        },
+        "sku": "SKU-GR-10360",
+        "name": "Guard Chakki Atta 10kg Edge",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "660"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "660"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309059"
+        },
+        "sku": "SKU-GR-11995",
+        "name": "Dalda Cooking Oil 5L Classic 51",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "350"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "350"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "1010"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "1260"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 132, Street 26, Johar Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735694610633"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735971810633"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735971810633"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309257"
+    },
+    "orderNo": "ORD-2025-000004",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee306a1a"
+    },
+    "customer": {
+      "name": "Rabia Anwar",
+      "email": "rabia.anwar4204@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308fbb"
+        },
+        "sku": "SKU-GR-11837",
+        "name": "Nestle Mineral Water 6x1.5L Pro 12",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "200"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "200"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "200"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "450"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 696, Street 36, Johar Town",
+      "city": "Peshawar",
+      "province": "Khyber Pakhtunkhwa",
+      "postalCode": "25000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735694815604"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736062015604"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736062015604"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309258"
+    },
+    "orderNo": "ORD-2025-000005",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307000"
+    },
+    "customer": {
+      "name": "Ayesha Siddiqui",
+      "email": "ayesha.siddiqui5714@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089c9"
+        },
+        "sku": "SKU-BS-10315",
+        "name": "Faber-Castell Geometry Box Edge",
+        "categoryId": "stationery",
+        "unitPrice": {
+          "$numberInt": "1410"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "2820"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308bf9"
+        },
+        "sku": "SKU-HK-10875",
+        "name": "Black+Decker Air Fryer Pro 12",
+        "categoryId": "kitchen-appliances",
+        "unitPrice": {
+          "$numberInt": "3980"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "7960"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308e2c"
+        },
+        "sku": "SKU-GR-11438",
+        "name": "Nestle Green Tea Prime",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "981"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "981"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309152"
+        },
+        "sku": "SKU-HK-12244",
+        "name": "Anex Toaster Neo",
+        "categoryId": "kitchen-appliances",
+        "unitPrice": {
+          "$numberInt": "5168"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "5168"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ac7"
+        },
+        "sku": "SKU-GR-10569",
+        "name": "Nestle Mineral Water 6x1.5L Comfort 73",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "160"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "320"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "17249"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "17249"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 411, Street 16, DHA Phase 5",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735696516464"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736056516464"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736056516464"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30925a"
+    },
+    "orderNo": "ORD-2025-000006",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee308293"
+    },
+    "customer": {
+      "name": "Hafsa Tariq",
+      "email": "hafsa.tariq10469@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308f79"
+        },
+        "sku": "SKU-HK-11771",
+        "name": "Prestige Non-stick Pan Lite",
+        "categoryId": "cookware",
+        "unitPrice": {
+          "$numberInt": "1420"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1420"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d5f"
+        },
+        "sku": "SKU-FA-11233",
+        "name": "Borjan Sandals Pro 11",
+        "categoryId": "footwear",
+        "unitPrice": {
+          "$numberInt": "2020"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2020"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308be6"
+        },
+        "sku": "SKU-FA-10856",
+        "name": "Stylo Joggers Prime",
+        "categoryId": "footwear",
+        "unitPrice": {
+          "$numberInt": "11580"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "11580"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "15020"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "15020"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 765, Street 1, Saddar",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735696708060"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735880308060"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735880308060"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30925d"
+    },
+    "orderNo": "ORD-2025-000007",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee308179"
+    },
+    "customer": {
+      "name": "Areeba Sheikh",
+      "email": "areeba.sheikh10187@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308bfc"
+        },
+        "sku": "SKU-BE-10878",
+        "name": "Hemani Conditioner X 71",
+        "categoryId": "haircare",
+        "unitPrice": {
+          "$numberInt": "580"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "580"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "580"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "830"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 793, Street 39, Satellite Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735696836175"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736046036175"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736046036175"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30925f"
+    },
+    "orderNo": "ORD-2025-000008",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305eb1"
+    },
+    "customer": {
+      "name": "Maryam Ahmed",
+      "email": "maryam.ahmed1283@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308bc7"
+        },
+        "sku": "SKU-GR-10825",
+        "name": "Mehran Cooking Oil 5L Lite",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "500"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "500"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d1c"
+        },
+        "sku": "SKU-GR-11166",
+        "name": "Nestle Coffee Jar Ultra",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "1710"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1710"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2210"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2460"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 80, Street 25, Gulberg",
+      "city": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "postalCode": "44000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735697135665"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735877135665"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735877135665"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309261"
+    },
+    "orderNo": "ORD-2025-000009",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307a3c"
+    },
+    "customer": {
+      "name": "Esha Ahmed",
+      "email": "esha.ahmed8334@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308fb7"
+        },
+        "sku": "SKU-FA-11833",
+        "name": "Stylo Formal Shoes Air 55",
+        "categoryId": "footwear",
+        "unitPrice": {
+          "$numberInt": "3900"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "3900"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "3900"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "4150"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 59, Street 20, Gulshan-e-Iqbal",
+      "city": "Rawalpindi",
+      "province": "Punjab",
+      "postalCode": "46000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735700305537"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735894705537"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735894705537"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309262"
+    },
+    "orderNo": "ORD-2025-000010",
+    "customerId": {
+      "$oid": "6b2954293d6c3009ee3059ae"
+    },
+    "customer": {
+      "name": "Maryam Qureshi",
+      "email": "maryam.qureshi0@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308cb5"
+        },
+        "sku": "SKU-FA-11063",
+        "name": "Outfitters Shalwar Kameez Pro",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "2010"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2010"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2010"
+      },
+      "discount": {
+        "$numberInt": "201"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2059"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 262, Street 17, Saddar",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735702422751"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735896822751"
+      }
+    },
+    "coupon": "WELCOME10",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735896822751"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309263"
+    },
+    "orderNo": "ORD-2025-000011",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee30881b"
+    },
+    "customer": {
+      "name": "Fahad Akhtar",
+      "email": "fahad.akhtar11885@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308934"
+        },
+        "sku": "SKU-GR-10166",
+        "name": "Falak Chakki Atta 10kg Pro 83",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "1120"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1120"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309158"
+        },
+        "sku": "SKU-GR-12250",
+        "name": "Tapal Juice Pack Air 87",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "120"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "240"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ede"
+        },
+        "sku": "SKU-FA-11616",
+        "name": "J. Kurta Lite 33",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "1737"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "3474"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "4834"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "5084"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 900, Street 1, Johar Town",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735703182721"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735897582721"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735897582721"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309264"
+    },
+    "orderNo": "ORD-2025-000012",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307657"
+    },
+    "customer": {
+      "name": "Bilal Gill",
+      "email": "bilal.gill7337@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d8c"
+        },
+        "sku": "SKU-GR-11278",
+        "name": "Falak Cooking Oil 5L Neo",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "2170"
+        },
+        "qty": {
+          "$numberInt": "3"
+        },
+        "lineTotal": {
+          "$numberInt": "6510"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308931"
+        },
+        "sku": "SKU-SP-10163",
+        "name": "CA Sports Tape Ball Bat Elite 69",
+        "categoryId": "cricket",
+        "unitPrice": {
+          "$numberInt": "9310"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "9310"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "15820"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "15820"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 613, Street 21, Bahria Town",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "EasyPaisa",
+      "status": "Refunded"
+    },
+    "status": "Returned",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735706719086"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736509519086"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736077519086"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309265"
+    },
+    "orderNo": "ORD-2025-000013",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee306b1d"
+    },
+    "customer": {
+      "name": "Maryam Mirza",
+      "email": "maryam.mirza4463@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308f72"
+        },
+        "sku": "SKU-GR-11764",
+        "name": "Dalda Basmati Rice 5kg X 58",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "186"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "186"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "186"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "436"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 498, Street 9, Model Town",
+      "city": "Hyderabad",
+      "province": "Sindh",
+      "postalCode": "71000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735707754526"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735891354526"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735891354526"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309266"
+    },
+    "orderNo": "ORD-2025-000014",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3071f1"
+    },
+    "customer": {
+      "name": "Iqra Saleem",
+      "email": "iqra.saleem6211@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309218"
+        },
+        "sku": "SKU-HK-12442",
+        "name": "Chen One Rug S 42",
+        "categoryId": "decor",
+        "unitPrice": {
+          "$numberInt": "689"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "689"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "689"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "939"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 185, Street 12, G-11",
+      "city": "Gujranwala",
+      "province": "Punjab",
+      "postalCode": "52250"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735708905226"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736058105226"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736058105226"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309268"
+    },
+    "orderNo": "ORD-2025-000015",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3071c9"
+    },
+    "customer": {
+      "name": "Usman Malik",
+      "email": "usman.malik6171@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ccd"
+        },
+        "sku": "SKU-GR-11087",
+        "name": "Lipton Coffee Jar Plus",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "700"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "700"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "700"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "950"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 272, Street 34, DHA Phase 5",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735709829421"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736084229421"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736084229421"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309269"
+    },
+    "orderNo": "ORD-2025-000016",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307379"
+    },
+    "customer": {
+      "name": "Faisal Farooq",
+      "email": "faisal.farooq6603@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308b3a"
+        },
+        "sku": "SKU-BE-10684",
+        "name": "Saeed Ghani Face Wash Prime",
+        "categoryId": "skincare",
+        "unitPrice": {
+          "$numberInt": "440"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "440"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ea5"
+        },
+        "sku": "SKU-GR-11559",
+        "name": "Kurkure Chocolate Pack Elite",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "100"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "100"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3091d2"
+        },
+        "sku": "SKU-FA-12372",
+        "name": "Outfitters Kurta Ultra 20",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "2570"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2570"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "3110"
+      },
+      "discount": {
+        "$numberInt": "311"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "3049"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 818, Street 35, Madina Town",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735711254854"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736092854854"
+      }
+    },
+    "coupon": "SALE10",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736092854854"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30926b"
+    },
+    "orderNo": "ORD-2025-000017",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3085ea"
+    },
+    "customer": {
+      "name": "Zainab Rana",
+      "email": "zainab.rana11324@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308e19"
+        },
+        "sku": "SKU-FA-11419",
+        "name": "Bonanza Satrangi Polo Shirt Air 95",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "7480"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "7480"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "7480"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "7480"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 238, Street 6, Satellite Town",
+      "city": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "postalCode": "44000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735713069589"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735921869589"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735921869589"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30926c"
+    },
+    "orderNo": "ORD-2025-000018",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307dab"
+    },
+    "customer": {
+      "name": "Danish Bhatti",
+      "email": "danish.bhatti9213@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308b00"
+        },
+        "sku": "SKU-BE-10626",
+        "name": "Dove Conditioner Edge",
+        "categoryId": "haircare",
+        "unitPrice": {
+          "$numberInt": "666"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "666"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30895c"
+        },
+        "sku": "SKU-EL-10206",
+        "name": "Oppo Smartphone Max",
+        "categoryId": "mobiles",
+        "unitPrice": {
+          "$numberInt": "131810"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "131810"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "132476"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "132476"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 147, Street 10, Johar Town",
+      "city": "Peshawar",
+      "province": "Khyber Pakhtunkhwa",
+      "postalCode": "25000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735713363793"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736066163793"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736066163793"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30926e"
+    },
+    "orderNo": "ORD-2025-000019",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee30867b"
+    },
+    "customer": {
+      "name": "Fahad Gill",
+      "email": "fahad.gill11469@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308a0a"
+        },
+        "sku": "SKU-EL-10380",
+        "name": "Anker Webcam X",
+        "categoryId": "accessories",
+        "unitPrice": {
+          "$numberInt": "3168"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "3168"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "3168"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "3418"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 292, Street 13, Peoples Colony",
+      "city": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "postalCode": "44000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735715669556"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735820069556"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735820069556"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309270"
+    },
+    "orderNo": "ORD-2025-000020",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee30751b"
+    },
+    "customer": {
+      "name": "Fahad Iqbal",
+      "email": "fahad.iqbal7021@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ed5"
+        },
+        "sku": "SKU-FA-11607",
+        "name": "Ndure Sneakers Neo 55",
+        "categoryId": "footwear",
+        "unitPrice": {
+          "$numberInt": "4389"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "8778"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "8778"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "8778"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 619, Street 29, Peoples Colony",
+      "city": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "postalCode": "44000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735716538012"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735921738012"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735921738012"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309271"
+    },
+    "orderNo": "ORD-2025-000021",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3061c6"
+    },
+    "customer": {
+      "name": "Ahmed Anwar",
+      "email": "ahmed.anwar2072@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ad8"
+        },
+        "sku": "SKU-EL-10586",
+        "name": "Sony Neckband S 87",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "1548"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1548"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "1548"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "1798"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 195, Street 32, Saddar",
+      "city": "Gujranwala",
+      "province": "Punjab",
+      "postalCode": "52250"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735716735746"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735893135746"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735893135746"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309272"
+    },
+    "orderNo": "ORD-2025-000022",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305ce3"
+    },
+    "customer": {
+      "name": "Sana Siddiqui",
+      "email": "sana.siddiqui821@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3090be"
+        },
+        "sku": "SKU-EL-12096",
+        "name": "Xiaomi Over-Ear Headphones Plus 71",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "4047"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "4047"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308f93"
+        },
+        "sku": "SKU-GR-11797",
+        "name": "Shan Tea 950g Comfort 80",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "430"
+        },
+        "qty": {
+          "$numberInt": "6"
+        },
+        "lineTotal": {
+          "$numberInt": "2580"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308c02"
+        },
+        "sku": "SKU-BE-10884",
+        "name": "Bonanza Satrangi Body Spray Plus 60",
+        "categoryId": "fragrances",
+        "unitPrice": {
+          "$numberInt": "14900"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "29800"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "36427"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "36427"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 318, Street 25, Model Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735717057508"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735922257508"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735922257508"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309275"
+    },
+    "orderNo": "ORD-2025-000023",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3086b9"
+    },
+    "customer": {
+      "name": "Hira Saleem",
+      "email": "hira.saleem11531@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089cf"
+        },
+        "sku": "SKU-GR-10321",
+        "name": "Coca-Cola Coffee Jar Plus 91",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "190"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "190"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "190"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "440"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 812, Street 3, Bahria Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735718497992"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736085697992"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736085697992"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309276"
+    },
+    "orderNo": "ORD-2025-000024",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee308645"
+    },
+    "customer": {
+      "name": "Asad Javed",
+      "email": "asad.javed11415@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d78"
+        },
+        "sku": "SKU-HK-11258",
+        "name": "Royal Dinner Set Neo",
+        "categoryId": "cookware",
+        "unitPrice": {
+          "$numberInt": "23770"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "47540"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089ea"
+        },
+        "sku": "SKU-FA-10348",
+        "name": "Bonanza Satrangi Jeans Plus",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "1672"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1672"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "49212"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "49212"
+      }
+    },
+    "shippingAddress": {
+      "line1": "Office 13, Blue Area",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735721539575"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735991539575"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735991539575"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309277"
+    },
+    "orderNo": "ORD-2025-000025",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305dba"
+    },
+    "customer": {
+      "name": "Saad Sheikh",
+      "email": "saad.sheikh1036@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308f2d"
+        },
+        "sku": "SKU-GR-11695",
+        "name": "Candyland Nimko Classic 2",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "747"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "747"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30890c"
+        },
+        "sku": "SKU-HK-10126",
+        "name": "Home Shoppe Table Lamp Comfort",
+        "categoryId": "decor",
+        "unitPrice": {
+          "$numberInt": "1220"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1220"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3088b3"
+        },
+        "sku": "SKU-BE-10037",
+        "name": "Head & Shoulders Shampoo Elite",
+        "categoryId": "haircare",
+        "unitPrice": {
+          "$numberInt": "513"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "513"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2480"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2730"
+      }
+    },
+    "shippingAddress": {
+      "line1": "Office 30, Main Boulevard",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735723006780"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735906606780"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735906606780"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309278"
+    },
+    "orderNo": "ORD-2025-000026",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3068ea"
+    },
+    "customer": {
+      "name": "Fahad Sheikh",
+      "email": "fahad.sheikh3900@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308af1"
+        },
+        "sku": "SKU-BE-10611",
+        "name": "Ajmal Eau de Parfum Ultra",
+        "categoryId": "fragrances",
+        "unitPrice": {
+          "$numberInt": "1530"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1530"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3091c8"
+        },
+        "sku": "SKU-BE-12362",
+        "name": "Conatural Moisturiser Prime",
+        "categoryId": "skincare",
+        "unitPrice": {
+          "$numberInt": "4990"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "4990"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "6520"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "6520"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 305, Street 27, Cantt",
+      "city": "Rawalpindi",
+      "province": "Punjab",
+      "postalCode": "46000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735723053519"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736003853519"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736003853519"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309279"
+    },
+    "orderNo": "ORD-2025-000027",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305ca5"
+    },
+    "customer": {
+      "name": "Ali Abbasi",
+      "email": "ali.abbasi759@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30921f"
+        },
+        "sku": "SKU-FA-12449",
+        "name": "J. Waistcoat X 82",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "4690"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "4690"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "4690"
+      },
+      "discount": {
+        "$numberInt": "469"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "4471"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 762, Street 34, Gulshan-e-Iqbal",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735723331127"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736007731127"
+      }
+    },
+    "coupon": "EIDMUBARAK",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736007731127"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30927a"
+    },
+    "orderNo": "ORD-2025-000028",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305e15"
+    },
+    "customer": {
+      "name": "Saad Anwar",
+      "email": "saad.anwar1127@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308b52"
+        },
+        "sku": "SKU-EL-10708",
+        "name": "Sony Over-Ear Headphones Ultra 70",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "2442"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2442"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3090ce"
+        },
+        "sku": "SKU-EL-12112",
+        "name": "Ronin Wireless Earbuds Comfort 98",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "29830"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "29830"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30903e"
+        },
+        "sku": "SKU-FA-11968",
+        "name": "Gul Ahmed Lawn Suit Air 81",
+        "categoryId": "women-clothing",
+        "unitPrice": {
+          "$numberInt": "2640"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "5280"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "37552"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "37552"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 844, Street 29, Satellite Town",
+      "city": "Sialkot",
+      "province": "Punjab",
+      "postalCode": "51310"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735727314727"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735903714727"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735903714727"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30927c"
+    },
+    "orderNo": "ORD-2025-000029",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3068fd"
+    },
+    "customer": {
+      "name": "Bilal Farooq",
+      "email": "bilal.farooq3919@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309243"
+        },
+        "sku": "SKU-EL-12485",
+        "name": "Anker Over-Ear Headphones Pro",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "12920"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "12920"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "12920"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "12920"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 54, Street 36, F-10 Markaz",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735728740855"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735930340855"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735930340855"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30927d"
+    },
+    "orderNo": "ORD-2025-000030",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee30752d"
+    },
+    "customer": {
+      "name": "Usman Ahmed",
+      "email": "usman.ahmed7039@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309192"
+        },
+        "sku": "SKU-HK-12308",
+        "name": "Habitt Table Lamp Classic 13",
+        "categoryId": "decor",
+        "unitPrice": {
+          "$numberInt": "2318"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2318"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2318"
+      },
+      "discount": {
+        "$numberInt": "232"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2336"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 823, Street 21, Johar Town",
+      "city": "Peshawar",
+      "province": "Khyber Pakhtunkhwa",
+      "postalCode": "25000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735731311601"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736109311601"
+      }
+    },
+    "coupon": "WELCOME10",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736109311601"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30927e"
+    },
+    "orderNo": "ORD-2025-000031",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305a0d"
+    },
+    "customer": {
+      "name": "Hira Aslam",
+      "email": "hira.aslam95@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3089f4"
+        },
+        "sku": "SKU-FA-10358",
+        "name": "Edenrobe Polo Shirt Air 19",
+        "categoryId": "men-clothing",
+        "unitPrice": {
+          "$numberInt": "1540"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1540"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3091bc"
+        },
+        "sku": "SKU-GR-12350",
+        "name": "Sunridge Sugar 5kg Neo 53",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "342"
+        },
+        "qty": {
+          "$numberInt": "6"
+        },
+        "lineTotal": {
+          "$numberInt": "2052"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "3592"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "3842"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 291, Street 39, Clifton",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735731562517"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736080762517"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736080762517"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309281"
+    },
+    "orderNo": "ORD-2025-000032",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305c41"
+    },
+    "customer": {
+      "name": "Hira Hussain",
+      "email": "hira.hussain659@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ac3"
+        },
+        "sku": "SKU-FA-10565",
+        "name": "Nishat Linen Embroidered Suit S 64",
+        "categoryId": "women-clothing",
+        "unitPrice": {
+          "$numberInt": "2048"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2048"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2048"
+      },
+      "discount": {
+        "$numberInt": "205"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2093"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 669, Street 40, DHA Phase 5",
+      "city": "Quetta",
+      "province": "Balochistan",
+      "postalCode": "87300"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735732266517"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736272266517"
+      }
+    },
+    "coupon": "WELCOME10",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736272266517"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309282"
+    },
+    "orderNo": "ORD-2025-000033",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3080a4"
+    },
+    "customer": {
+      "name": "Maryam Gill",
+      "email": "maryam.gill9974@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30894c"
+        },
+        "sku": "SKU-SP-10190",
+        "name": "Sohrab Kids Cycle S 25",
+        "categoryId": "cycling",
+        "unitPrice": {
+          "$numberInt": "62970"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "62970"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "62970"
+      },
+      "discount": {
+        "$numberInt": "2000"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "60970"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 11, Street 13, Cantt",
+      "city": "Multan",
+      "province": "Punjab",
+      "postalCode": "60000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735733296136"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736010496136"
+      }
+    },
+    "coupon": "EIDMUBARAK",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736010496136"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309283"
+    },
+    "orderNo": "ORD-2025-000034",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3075d2"
+    },
+    "customer": {
+      "name": "Talha Anwar",
+      "email": "talha.anwar7204@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308ec4"
+        },
+        "sku": "SKU-GR-11590",
+        "name": "Dalda Cooking Oil 5L Pro 2",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "279"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "279"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309159"
+        },
+        "sku": "SKU-GR-12251",
+        "name": "Guard Daal Mash 1kg Neo 57",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "450"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "450"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "729"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "979"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 240, Street 32, Clifton",
+      "city": "Peshawar",
+      "province": "Khyber Pakhtunkhwa",
+      "postalCode": "25000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Cancelled"
+    },
+    "status": "Cancelled",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735734027522"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735834827522"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309284"
+    },
+    "orderNo": "ORD-2025-000035",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3077ce"
+    },
+    "customer": {
+      "name": "Iqra Ahmed",
+      "email": "iqra.ahmed7712@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308cf8"
+        },
+        "sku": "SKU-GR-11130",
+        "name": "Falak Basmati Rice 5kg S 2",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "255"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "510"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d3b"
+        },
+        "sku": "SKU-BE-11197",
+        "name": "Garnier Serum Style",
+        "categoryId": "skincare",
+        "unitPrice": {
+          "$numberInt": "5520"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "5520"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "6030"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "6030"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 98, Street 1, G-11",
+      "city": "Multan",
+      "province": "Punjab",
+      "postalCode": "60000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Cancelled"
+    },
+    "status": "Cancelled",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735736122507"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735739722507"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309285"
+    },
+    "orderNo": "ORD-2025-000036",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3061bc"
+    },
+    "customer": {
+      "name": "Zain Akhtar",
+      "email": "zain.akhtar2062@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308c22"
+        },
+        "sku": "SKU-GR-10916",
+        "name": "LU Chocolate Pack S 70",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "77"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "154"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "154"
+      },
+      "discount": {
+        "$numberInt": "15"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "389"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 383, Street 7, Bahria Town",
+      "city": "Islamabad",
+      "province": "Islamabad Capital Territory",
+      "postalCode": "44000"
+    },
+    "payment": {
+      "method": "EasyPaisa",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735736549203"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735941749203"
+      }
+    },
+    "coupon": "EIDMUBARAK",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735941749203"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309286"
+    },
+    "orderNo": "ORD-2025-000037",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305a74"
+    },
+    "customer": {
+      "name": "Maryam Akhtar",
+      "email": "maryam.akhtar198@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308fa0"
+        },
+        "sku": "SKU-BE-11810",
+        "name": "Ajmal Eau de Parfum Edge",
+        "categoryId": "fragrances",
+        "unitPrice": {
+          "$numberInt": "2520"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2520"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2520"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2770"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 97, Street 23, Cantt",
+      "city": "Hyderabad",
+      "province": "Sindh",
+      "postalCode": "71000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Refunded"
+    },
+    "status": "Returned",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735738005705"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736720805705"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736116005705"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309287"
+    },
+    "orderNo": "ORD-2025-000038",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307a89"
+    },
+    "customer": {
+      "name": "Imran Farooq",
+      "email": "imran.farooq8411@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308940"
+        },
+        "sku": "SKU-BE-10178",
+        "name": "Conatural Sunscreen SPF 50 Edge",
+        "categoryId": "skincare",
+        "unitPrice": {
+          "$numberInt": "1090"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1090"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "1090"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "1340"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 131, Street 5, University Road",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735738060909"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735928860909"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735928860909"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309288"
+    },
+    "orderNo": "ORD-2025-000039",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305d79"
+    },
+    "customer": {
+      "name": "Danish Nawaz",
+      "email": "danish.nawaz971@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308995"
+        },
+        "sku": "SKU-FA-10263",
+        "name": "Nishat Linen Kurti Prime",
+        "categoryId": "women-clothing",
+        "unitPrice": {
+          "$numberInt": "2560"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "2560"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2560"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2810"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 460, Street 9, Cantt",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "EasyPaisa",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735740937631"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735924537631"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735924537631"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309289"
+    },
+    "orderNo": "ORD-2025-000040",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307265"
+    },
+    "customer": {
+      "name": "Ahmed Sheikh",
+      "email": "ahmed.sheikh6327@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308cdf"
+        },
+        "sku": "SKU-EL-11105",
+        "name": "Infinix Smartphone Comfort 83",
+        "categoryId": "mobiles",
+        "unitPrice": {
+          "$numberInt": "28370"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "28370"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308faf"
+        },
+        "sku": "SKU-EL-11825",
+        "name": "Sony Wireless Earbuds Elite 9",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "1610"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1610"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "29980"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "29980"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 643, Street 4, F-10 Markaz",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735743418422"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736096218422"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736096218422"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30928b"
+    },
+    "orderNo": "ORD-2025-000041",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee305e52"
+    },
+    "customer": {
+      "name": "Iqra Ahmed",
+      "email": "iqra.ahmed1188@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308eb0"
+        },
+        "sku": "SKU-EL-11570",
+        "name": "JBL Bluetooth Speaker Plus 37",
+        "categoryId": "audio",
+        "unitPrice": {
+          "$numberInt": "7390"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "7390"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "7390"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "7390"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 63, Street 29, Cantt",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "EasyPaisa",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735743805485"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735952605485"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735952605485"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30928c"
+    },
+    "orderNo": "ORD-2025-000042",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3083ce"
+    },
+    "customer": {
+      "name": "Ayesha Javed",
+      "email": "ayesha.javed10784@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308a31"
+        },
+        "sku": "SKU-EL-10419",
+        "name": "Anker Fast Charger Classic",
+        "categoryId": "accessories",
+        "unitPrice": {
+          "$numberInt": "6090"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "12180"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3090c4"
+        },
+        "sku": "SKU-SP-12102",
+        "name": "Liveup Yoga Mat Style",
+        "categoryId": "fitness",
+        "unitPrice": {
+          "$numberInt": "1020"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1020"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30909f"
+        },
+        "sku": "SKU-GR-12065",
+        "name": "LU Cookies Tin Lite",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "144"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "144"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "13344"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "13344"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 34, Street 21, Peoples Colony",
+      "city": "Faisalabad",
+      "province": "Punjab",
+      "postalCode": "38000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735744474488"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736100874488"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736100874488"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30928d"
+    },
+    "orderNo": "ORD-2025-000043",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307991"
+    },
+    "customer": {
+      "name": "Fatima Raza",
+      "email": "fatima.raza8163@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308bca"
+        },
+        "sku": "SKU-GR-10828",
+        "name": "Falak Cooking Oil 5L Air",
+        "categoryId": "staples",
+        "unitPrice": {
+          "$numberInt": "740"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "1480"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308b65"
+        },
+        "sku": "SKU-FA-10727",
+        "name": "Khaadi Shawl Max 30",
+        "categoryId": "women-clothing",
+        "unitPrice": {
+          "$numberInt": "10270"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "20540"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "22020"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "22020"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 553, Street 4, Gulberg",
+      "city": "Hyderabad",
+      "province": "Sindh",
+      "postalCode": "71000"
+    },
+    "payment": {
+      "method": "Card",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735745101662"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735928701662"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735928701662"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30928e"
+    },
+    "orderNo": "ORD-2025-000044",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3063c6"
+    },
+    "customer": {
+      "name": "Asad Khan",
+      "email": "asad.khan2584@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3088dc"
+        },
+        "sku": "SKU-GR-10078",
+        "name": "Coca-Cola Green Tea Lite",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "450"
+        },
+        "qty": {
+          "$numberInt": "6"
+        },
+        "lineTotal": {
+          "$numberInt": "2700"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d89"
+        },
+        "sku": "SKU-GR-11275",
+        "name": "Shan Mineral Water 6x1.5L Air 90",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "260"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "260"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2960"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "3210"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 387, Street 30, Madina Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735745417704"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736123417704"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736123417704"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee30928f"
+    },
+    "orderNo": "ORD-2025-000045",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee30615d"
+    },
+    "customer": {
+      "name": "Amna Sheikh",
+      "email": "amna.sheikh1967@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308d36"
+        },
+        "sku": "SKU-GR-11192",
+        "name": "LU Biscuits Box Pro 78",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "790"
+        },
+        "qty": {
+          "$numberInt": "3"
+        },
+        "lineTotal": {
+          "$numberInt": "2370"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2370"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2620"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 871, Street 32, Gulberg",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735747916969"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736035916969"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736035916969"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309290"
+    },
+    "orderNo": "ORD-2025-000046",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee3084a4"
+    },
+    "customer": {
+      "name": "Sana Siddiqui",
+      "email": "sana.siddiqui10998@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309220"
+        },
+        "sku": "SKU-EL-12450",
+        "name": "Dany Fast Charger X 11",
+        "categoryId": "accessories",
+        "unitPrice": {
+          "$numberInt": "1045"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "2090"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "2090"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "2340"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 503, Street 32, Gulberg",
+      "city": "Rawalpindi",
+      "province": "Punjab",
+      "postalCode": "46000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735749526055"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735843126055"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735843126055"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309291"
+    },
+    "orderNo": "ORD-2025-000047",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307e5b"
+    },
+    "customer": {
+      "name": "Hafsa Sheikh",
+      "email": "hafsa.sheikh9389@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee309117"
+        },
+        "sku": "SKU-GR-12185",
+        "name": "Lipton Green Tea Elite",
+        "categoryId": "beverages",
+        "unitPrice": {
+          "$numberInt": "837"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "837"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "837"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "250"
+      },
+      "grandTotal": {
+        "$numberInt": "1087"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 63, Street 2, G-11",
+      "city": "Multan",
+      "province": "Punjab",
+      "postalCode": "60000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735750301132"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736045501132"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736045501132"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309292"
+    },
+    "orderNo": "ORD-2025-000048",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307434"
+    },
+    "customer": {
+      "name": "Asad Chaudhry",
+      "email": "asad.chaudhry6790@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30891f"
+        },
+        "sku": "SKU-HK-10145",
+        "name": "Habitt Cushion Set Prime 77",
+        "categoryId": "decor",
+        "unitPrice": {
+          "$numberInt": "1600"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "1600"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308fc7"
+        },
+        "sku": "SKU-HK-11849",
+        "name": "Royal Pressure Cooker X 53",
+        "categoryId": "cookware",
+        "unitPrice": {
+          "$numberInt": "9809"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "9809"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "11409"
+      },
+      "discount": {
+        "$numberInt": "1141"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "10268"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 396, Street 28, Johar Town",
+      "city": "Karachi",
+      "province": "Sindh",
+      "postalCode": "74000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Cancelled"
+    },
+    "status": "Cancelled",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735750638566"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735847838566"
+      }
+    },
+    "coupon": "WELCOME10"
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309293"
+    },
+    "orderNo": "ORD-2025-000049",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee306526"
+    },
+    "customer": {
+      "name": "Talha Sheikh",
+      "email": "talha.sheikh2936@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3088f8"
+        },
+        "sku": "SKU-BE-10106",
+        "name": "Bonanza Satrangi Eau de Parfum Elite",
+        "categoryId": "fragrances",
+        "unitPrice": {
+          "$numberInt": "24574"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "24574"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308c32"
+        },
+        "sku": "SKU-BS-10932",
+        "name": "Deer Ball Pen Box Classic",
+        "categoryId": "stationery",
+        "unitPrice": {
+          "$numberInt": "120"
+        },
+        "qty": {
+          "$numberInt": "3"
+        },
+        "lineTotal": {
+          "$numberInt": "360"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "24934"
+      },
+      "discount": {
+        "$numberInt": "2000"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "22934"
+      }
+    },
+    "shippingAddress": {
+      "line1": "House 265, Street 30, Madina Town",
+      "city": "Lahore",
+      "province": "Punjab",
+      "postalCode": "54000"
+    },
+    "payment": {
+      "method": "COD",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735751182068"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1735938382068"
+      }
+    },
+    "coupon": "SALE10",
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1735938382068"
+      }
+    }
+  },
+  {
+    "_id": {
+      "$oid": "6b29542e3d6c3009ee309295"
+    },
+    "orderNo": "ORD-2025-000050",
+    "customerId": {
+      "$oid": "6b29542a3d6c3009ee307947"
+    },
+    "customer": {
+      "name": "Amna Tariq",
+      "email": "amna.tariq8089@mail.pk"
+    },
+    "items": [
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee3088c3"
+        },
+        "sku": "SKU-HK-10053",
+        "name": "Westpoint Toaster Style 59",
+        "categoryId": "kitchen-appliances",
+        "unitPrice": {
+          "$numberInt": "90000"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "90000"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee308adb"
+        },
+        "sku": "SKU-EL-10589",
+        "name": "Acer Notebook Neo",
+        "categoryId": "laptops",
+        "unitPrice": {
+          "$numberInt": "214821"
+        },
+        "qty": {
+          "$numberInt": "1"
+        },
+        "lineTotal": {
+          "$numberInt": "214821"
+        }
+      },
+      {
+        "productId": {
+          "$oid": "6b29542a3d6c3009ee30923a"
+        },
+        "sku": "SKU-GR-12476",
+        "name": "Peek Freans Nimko Lite 14",
+        "categoryId": "snacks",
+        "unitPrice": {
+          "$numberInt": "480"
+        },
+        "qty": {
+          "$numberInt": "2"
+        },
+        "lineTotal": {
+          "$numberInt": "960"
+        }
+      }
+    ],
+    "totals": {
+      "subtotal": {
+        "$numberInt": "305781"
+      },
+      "discount": {
+        "$numberInt": "0"
+      },
+      "shippingFee": {
+        "$numberInt": "0"
+      },
+      "grandTotal": {
+        "$numberInt": "305781"
+      }
+    },
+    "shippingAddress": {
+      "line1": "Office 27, Kohinoor City",
+      "city": "Rawalpindi",
+      "province": "Punjab",
+      "postalCode": "46000"
+    },
+    "payment": {
+      "method": "JazzCash",
+      "status": "Paid"
+    },
+    "status": "Delivered",
+    "placedAt": {
+      "$date": {
+        "$numberLong": "1735751388627"
+      }
+    },
+    "updatedAt": {
+      "$date": {
+        "$numberLong": "1736114988627"
+      }
+    },
+    "deliveredAt": {
+      "$date": {
+        "$numberLong": "1736114988627"
+      }
+    }
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "T01",
+    "group": "Duplicate",
+    "what": "Customer registers with an email that exists",
+    "expected": "rejected 11000",
+    "got": "rejected 11000",
+    "ok": true
+  },
+  {
+    "id": "T02",
+    "group": "Duplicate",
+    "what": "Second product with an existing SKU",
+    "expected": "rejected 11000",
+    "got": "rejected 11000",
+    "ok": true
+  },
+  {
+    "id": "T03",
+    "group": "Duplicate",
+    "what": "Two orders with the same order number",
+    "expected": "rejected 11000",
+    "got": "rejected 11000",
+    "ok": true
+  },
+  {
+    "id": "T04",
+    "group": "Duplicate",
+    "what": "Customer reviews the same product twice",
+    "expected": "rejected 11000",
+    "got": "rejected 11000",
+    "ok": true
+  },
+  {
+    "id": "T05",
+    "group": "Duplicate",
+    "what": "Same tag twice in a product's tags",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T06",
+    "group": "Duplicate",
+    "what": "$addToSet with existing tags adds nothing",
+    "expected": "tags unchanged",
+    "got": "3 -> 3",
+    "ok": true
+  },
+  {
+    "id": "T07",
+    "group": "Invalid data",
+    "what": "Email 'ali@mail' (no domain ending)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T08",
+    "group": "Invalid data",
+    "what": "Phone '+92 300 1234567' (wrong format)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T09",
+    "group": "Invalid data",
+    "what": "Price 0",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T10",
+    "group": "Invalid data",
+    "what": "Discount 95% (max 70%)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T11",
+    "group": "Invalid data",
+    "what": "Price as text '1500'",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T12",
+    "group": "Invalid data",
+    "what": "Reserved stock greater than stock on hand ($expr)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T13",
+    "group": "Invalid data",
+    "what": "Overselling: update that makes stock negative",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T14",
+    "group": "Invalid data",
+    "what": "Order line where lineTotal ≠ unitPrice × qty ($expr + $map)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T15",
+    "group": "Invalid data",
+    "what": "Subtotal ≠ sum of lines",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T16",
+    "group": "Invalid data",
+    "what": "grandTotal ≠ subtotal − discount + shipping",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T17",
+    "group": "Invalid data",
+    "what": "Discount larger than the subtotal",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T18",
+    "group": "Invalid data",
+    "what": "Quantity 0 in an order line",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T19",
+    "group": "Invalid data",
+    "what": "Payment method 'Bitcoin'",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T20",
+    "group": "Invalid data",
+    "what": "Order status 'Lost'",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T21",
+    "group": "Invalid data",
+    "what": "Review with 6 stars",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T22",
+    "group": "Invalid data",
+    "what": "Stock movement OUT with a positive quantity ($expr)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T23",
+    "group": "Invalid data",
+    "what": "Sixth address for a customer (max 5)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T24",
+    "group": "Missing fields",
+    "what": "Order with no items (empty array)",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T25",
+    "group": "Missing fields",
+    "what": "Product without a SKU",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T26",
+    "group": "Missing fields",
+    "what": "Customer without an email",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T27",
+    "group": "Missing fields",
+    "what": "Order without a shipping address",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T28",
+    "group": "Missing fields",
+    "what": "$unset the price of an existing product",
+    "expected": "rejected 121",
+    "got": "rejected 121",
+    "ok": true
+  },
+  {
+    "id": "T29",
+    "group": "Missing fields",
+    "what": "POSITIVE CONTROL: a fully valid order is accepted",
+    "expected": "inserted",
+    "got": "inserted",
+    "ok": true
+  },
+  {
+    "id": "T30",
+    "group": "Integrity",
+    "what": "Every order belongs to an existing customer",
+    "expected": "0 orphans",
+    "got": "0 orphans",
+    "ok": true
+  },
+  {
+    "id": "T31",
+    "group": "Integrity",
+    "what": "Every order line points to an existing product",
+    "expected": "0 orphans",
+    "got": "0 orphans",
+    "ok": true
+  },
+  {
+    "id": "T32",
+    "group": "Integrity",
+    "what": "Stock on hand = sum of the stock ledger, for every product",
+    "expected": "0 mismatches",
+    "got": "0 mismatches",
+    "ok": true
+  },
+  {
+    "id": "T33",
+    "group": "Integrity",
+    "what": "rating.count and rating.avg match the reviews collection",
+    "expected": "0 mismatches",
+    "got": "0 mismatches",
+    "ok": true
+  },
+  {
+    "id": "T34",
+    "group": "Integrity",
+    "what": "Delivered orders have deliveredAt after placedAt",
+    "expected": "0 bad orders",
+    "got": "0 bad orders",
+    "ok": true
+  },
+  {
+    "id": "T35",
+    "group": "Performance",
+    "what": "No workload query uses COLLSCAN after indexing",
+    "expected": "0 of 10",
+    "got": "0 of 10",
+    "ok": true
+  },
+  {
+    "id": "T36",
+    "group": "Performance",
+    "what": "Covered query P9 reads 0 documents",
+    "expected": "0 docs",
+    "got": "0 docs",
+    "ok": true
+  },
+  {
+    "id": "T37",
+    "group": "Performance",
+    "what": "Documents examined by the workload fall by > 80%",
+    "expected": "> 80% less",
+    "got": "429,913 -> 535 (-99.9%)",
+    "ok": true
+  },
+  {
+    "id": "T38",
+    "group": "Performance",
+    "what": "Daily summary answers the yearly report faster with the same totals",
+    "expected": "faster & equal",
+    "got": "128 -> 7 ms, equal=true",
+    "ok": true
+  },
+  {
+    "id": "T39",
+    "group": "Performance",
+    "what": "LIVE explain: 'my orders' uses ix_orders_customer_date",
+    "expected": "IXSCAN",
+    "got": "IXSCAN",
+    "ok": true
+  },
+  {
+    "id": "T40",
+    "group": "Performance",
+    "what": "LIVE: stock ledger with index vs forced COLLSCAN",
+    "expected": "index faster",
+    "got": "64 ms vs 2 ms",
+    "ok": true
+  }
+]

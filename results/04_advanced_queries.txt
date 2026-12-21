@@ -1,0 +1,145 @@
+
+--------------------------------------------------------------------------------
+Q1. Electronics (any sub-category) priced 20,000–80,000, rated 4+, best rated first
+--------------------------------------------------------------------------------
+   name                         | categoryId | price  | rating.avg | rating.count
+   -----------------------------+------------+--------+------------+-------------
+   Infinix Smartphone Elite 14  | mobiles    | 27,530 | 5          | 2           
+   Oppo Smartphone Style        | mobiles    | 31,010 | 5          | 2           
+   Audionic Neckband S          | audio      | 33,280 | 5          | 1           
+   Xiaomi Smartphone Elite 68   | mobiles    | 67,570 | 5          | 1           
+   Xiaomi Smartphone Elite      | mobiles    | 30,840 | 5          | 1           
+   Apple Smartphone Pro         | mobiles    | 25,110 | 4.83       | 12          
+   JBL Wireless Earbuds Edge 16 | audio      | 22,710 | 4.8        | 5           
+   Tecno Smartphone Max 72      | mobiles    | 65,470 | 4.75       | 8           
+
+--------------------------------------------------------------------------------
+Q2. Mobiles with at least 8 GB RAM AND 256 GB storage from Samsung or Xiaomi (attribute pattern + $elemMatch)
+--------------------------------------------------------------------------------
+   name                       | price   | specs                                       
+   ---------------------------+---------+---------------------------------------------
+   Xiaomi Smartphone Ultra    | 61,430  | ram_gb=8, storage_gb=256, color=Black, netw…
+   Xiaomi Smartphone Lite     | 90,280  | ram_gb=16, storage_gb=256, color=Black, net…
+   Xiaomi Smartphone Ultra 38 | 161,600 | ram_gb=12, storage_gb=256, color=Green, net…
+   Xiaomi Smartphone Elite 55 | 59,380  | ram_gb=8, storage_gb=256, color=Silver, net…
+   Samsung Smartphone Max 16  | 102,410 | ram_gb=12, storage_gb=256, color=Silver, ne…
+   Samsung Smartphone Comfort | 28,980  | ram_gb=16, storage_gb=256, color=Blue, netw…
+   total: 15
+
+--------------------------------------------------------------------------------
+Q3. Products at or below their reorder level ($expr compares two fields)
+--------------------------------------------------------------------------------
+   total: 279
+   sku          | name                     | stock.onHand | stock.reorderLevel
+   -------------+--------------------------+--------------+-------------------
+   SKU-BE-10846 | J. Attar Elite           | 0            | 12                
+   SKU-EL-10112 | Lenovo Ultrabook Classic | 0            | 3                 
+   SKU-HK-10879 | Molty Bed X              | 0            | 4                 
+   SKU-FA-11062 | Casio Digital Watch Edge | 0            | 3                 
+   SKU-HK-10986 | Habitt Bookshelf Pro     | 0            | 5                 
+   SKU-EL-10486 | Apple Notebook Prime 94  | 0            | 2                 
+
+--------------------------------------------------------------------------------
+Q4. Products whose price AFTER discount is under PKR 1,000 and discount is at least 20% ($expr arithmetic)
+--------------------------------------------------------------------------------
+   name                                  | price | discountPct | salePrice
+   --------------------------------------+-------+-------------+----------
+   Dalda Chakki Atta 10kg Lite 27        | 400   | 20          | 320      
+   Nestle Coffee Jar Edge 10             | 1,030 | 20          | 824      
+   The Ordinary Sunscreen SPF 50 Plus 93 | 520   | 20          | 416      
+   A4Tech Webcam Max 71                  | 810   | 20          | 648      
+   Dany Power Bank Prime                 | 800   | 40          | 480      
+   Kurkure Cookies Tin Style             | 120   | 30          | 84       
+   total: 113
+
+--------------------------------------------------------------------------------
+Q5. Bulk orders: orders with ONE line of 6 or more units ($elemMatch on embedded items)
+--------------------------------------------------------------------------------
+   total: 4596
+   orderNo         | city       | line                             
+   ----------------+------------+----------------------------------
+   ORD-2025-000022 | Lahore     | 6 x Shan Tea 950g Comfort 80     
+   ORD-2025-000031 | Faisalabad | 6 x Sunridge Sugar 5kg Neo 53    
+   ORD-2025-000044 | Lahore     | 6 x Coca-Cola Green Tea Lite     
+   ORD-2025-000051 | Karachi    | 6 x Dalda Daal Mash 1kg Pro      
+   ORD-2025-000082 | Karachi    | 6 x Falak Chakki Atta 10kg Air 23
+
+--------------------------------------------------------------------------------
+Q6. Delivered orders to Lahore or Karachi in Oct–Nov 2026 that contain the best-selling SKU SKU-GR-11183
+--------------------------------------------------------------------------------
+   total: 10
+   orderNo         | placedAt   | shippingAddress.city | customer.name | totals.grandTotal
+   ----------------+------------+----------------------+---------------+------------------
+   ORD-2026-051655 | 2026-10-07 | Karachi              | Amna Siddiqui | 371              
+   ORD-2026-051959 | 2026-10-10 | Karachi              | Kiran Anwar   | 221,107          
+   ORD-2026-052448 | 2026-10-15 | Karachi              | Maryam Iqbal  | 310              
+   ORD-2026-053086 | 2026-10-22 | Lahore               | Sidra Iqbal   | 1,805            
+   ORD-2026-053175 | 2026-10-23 | Karachi              | Zain Anwar    | 3,547            
+
+--------------------------------------------------------------------------------
+Q7. Active customers whose DEFAULT address is in Karachi ($elemMatch keeps city and isDefault on the same address)
+--------------------------------------------------------------------------------
+   total: 2780
+   without $elemMatch (wrong — matches a Karachi office + any default): 2974
+
+--------------------------------------------------------------------------------
+Q8. Best-loved products: rating ≥ 4.5 with at least 20 reviews
+--------------------------------------------------------------------------------
+   name                                | brand  | rating.avg | rating.count
+   ------------------------------------+--------+------------+-------------
+   Shan Mineral Water 6x1.5L Prime     | Shan   | 4.6        | 57          
+   LU Chocolate Pack Comfort           | LU     | 4.58       | 55          
+   Lipton Mineral Water 6x1.5L Lite 14 | Lipton | 4.58       | 53          
+   Shan Juice Pack Classic 99          | Shan   | 4.67       | 52          
+   Falak Cooking Oil 5L Elite          | Falak  | 4.53       | 51          
+   Falak Chakki Atta 10kg Pro 83       | Falak  | 4.52       | 50          
+
+--------------------------------------------------------------------------------
+Q9. Active products that have never been reviewed ($size on an embedded array)
+--------------------------------------------------------------------------------
+   total: 446
+
+--------------------------------------------------------------------------------
+Q10. Pagination: page 2 of laptops (8 per page), cheapest first
+--------------------------------------------------------------------------------
+   name                    | price  
+   ------------------------+--------
+   HP Ultrabook Lite 68    | 100,380
+   Apple Laptop Style      | 100,890
+   Asus Ultrabook Prime    | 102,430
+   Lenovo Notebook Edge 65 | 102,710
+   Dell Ultrabook S        | 109,190
+   HP Laptop Comfort       | 109,560
+   Acer Notebook Edge      | 110,190
+   Dell Laptop Neo 59      | 111,260
+
+--------------------------------------------------------------------------------
+Q11. Stuck orders: still Pending more than 3 days after they were placed
+--------------------------------------------------------------------------------
+   total: 181
+   orderNo         | placedAt   | payment.method | shippingAddress.city
+   ----------------+------------+----------------+---------------------
+   ORD-2025-000127 | 2025-01-03 | Card           | Islamabad           
+   ORD-2025-000327 | 2025-01-06 | Card           | Faisalabad          
+   ORD-2025-000847 | 2025-01-15 | COD            | Islamabad           
+   ORD-2025-001485 | 2025-01-25 | COD            | Rawalpindi          
+   ORD-2025-001490 | 2025-01-25 | COD            | Karachi             
+
+--------------------------------------------------------------------------------
+Q12. Search: names containing 'wireless' (case-insensitive $regex)
+--------------------------------------------------------------------------------
+   name                           | price
+   -------------------------------+------
+   Audionic Wireless Earbuds Plus | 1,720
+   Anker Wireless Mouse Style 25  | 6,780
+   Xiaomi Wireless Earbuds Neo 46 | 2,110
+   Anker Wireless Earbuds Prime   | 5,880
+   Dany Wireless Mouse Prime      | 3,630
+   Anker Wireless Earbuds Neo     | 3,940
+   total: 75
+
+--------------------------------------------------------------------------------
+Q13. distinct: brands sold in Fashion, and cities that received orders
+--------------------------------------------------------------------------------
+   fashion brands: Alkaram, Bata, Bonanza Satrangi, Borjan, Casio, Citizen, Edenrobe, Fossil, Gul Ahmed, J., Khaadi, Limelight, Ndure, Nishat Linen, Outfitters, Sapphire, Seiko, Servis, Stylo
+   cities: Faisalabad, Gujranwala, Hyderabad, Islamabad, Karachi, Lahore, Multan, Peshawar, Quetta, Rawalpindi, Sialkot

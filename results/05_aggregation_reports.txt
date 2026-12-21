@@ -1,0 +1,138 @@
+
+====================================================================================
+REPORT 1: Monthly sales 2026 (delivered orders): revenue, orders, average order value, growth
+====================================================================================
+   month   | orders | revenue    | avgOrderValue | growth%
+   --------+--------+------------+---------------+--------
+   2026-01 | 2,156  | 35,175,747 | 16,315        | 11     
+   2026-02 | 2,053  | 30,642,817 | 14,926        | -12.9  
+   2026-03 | 2,797  | 47,446,047 | 16,963        | 54.8   
+   2026-04 | 2,190  | 35,448,771 | 16,187        | -25.3  
+   2026-05 | 2,348  | 38,876,629 | 16,557        | 9.7    
+   2026-06 | 2,348  | 38,785,152 | 16,518        | -0.2   
+   2026-07 | 2,465  | 39,985,870 | 16,221        | 3.1    
+   2026-08 | 2,412  | 39,407,796 | 16,338        | -1.4   
+   2026-09 | 2,484  | 36,403,646 | 14,655        | -7.6   
+   2026-10 | 2,550  | 40,618,686 | 15,929        | 11.6   
+   2026-11 | 3,690  | 57,555,498 | 15,598        | 41.7   
+
+====================================================================================
+REPORT 2: Top 10 products by revenue in 2026 ($unwind the embedded order lines)
+====================================================================================
+   sku          | name                         | unitsSold | revenue  
+   -------------+------------------------------+-----------+----------
+   SKU-EL-12044 | Xiaomi Smartphone Prime 96   | 19        | 7,625,840
+   SKU-EL-11875 | Vivo Smartphone Air 95       | 22        | 5,687,660
+   SKU-EL-12411 | Realme Smartphone Prime 72   | 24        | 5,654,400
+   SKU-EL-10383 | Tecno Smartphone Edge        | 51        | 4,544,559
+   SKU-EL-12150 | Acer Notebook Lite           | 12        | 4,232,160
+   SKU-EL-10433 | Apple Smartphone Air 47      | 45        | 4,059,000
+   SKU-EL-11327 | HP Notebook Edge 47          | 11        | 3,970,780
+   SKU-EL-11333 | JBL Wireless Earbuds Lite 63 | 77        | 3,498,880
+   SKU-EL-12301 | Asus Ultrabook Plus 64       | 7         | 3,392,620
+   SKU-EL-11269 | Infinix Smartphone Air 7     | 8         | 3,350,400
+
+====================================================================================
+REPORT 3: Revenue by top-level category, 2025 vs 2026 ($lookup to the category tree)
+====================================================================================
+   category               | revenue2025 | revenue2026 | change% | share2026%
+   -----------------------+-------------+-------------+---------+-----------
+   Electronics            | 224,015,420 | 267,467,896 | 19.4    | 58.5      
+   Fashion                | 54,197,098  | 67,844,811  | 25.2    | 14.8      
+   Home & Kitchen         | 35,426,888  | 44,737,506  | 26.3    | 9.8       
+   Sports & Outdoors      | 22,043,808  | 27,408,603  | 24.3    | 6         
+   Grocery                | 21,688,442  | 26,672,017  | 23      | 5.8       
+   Beauty & Personal Care | 12,263,427  | 14,348,620  | 17      | 3.1       
+   Books & Stationery     | 7,594,140   | 9,093,801   | 19.7    | 2         
+
+====================================================================================
+REPORT 4: Payment methods: share of orders, cancellation rate and average basket
+====================================================================================
+   method    | orders | share% | cancelled% | returned% | avgBasket
+   ----------+--------+--------+------------+-----------+----------
+   COD       | 32,915 | 54.9   | 10.5       | 4.2       | 16,022   
+   Card      | 10,805 | 18     | 5.4        | 4.3       | 15,752   
+   JazzCash  | 9,644  | 16.1   | 5.3        | 4.2       | 16,299   
+   EasyPaisa | 6,638  | 11.1   | 5          | 4.4       | 16,061   
+
+====================================================================================
+REPORT 5: Sales by city with average delivery time ($dateDiff)
+====================================================================================
+   city       | orders | revenue     | avgDeliveryDays
+   -----------+--------+-------------+----------------
+   Karachi    | 12,787 | 202,309,594 | 3.2            
+   Lahore     | 11,013 | 179,635,603 | 3.2            
+   Islamabad  | 5,338  | 85,726,627  | 2.2            
+   Faisalabad | 4,289  | 69,134,908  | 3.2            
+   Rawalpindi | 4,356  | 66,501,202  | 2.7            
+   Peshawar   | 3,234  | 54,455,458  | 4.2            
+   Multan     | 3,107  | 49,467,073  | 3.7            
+   Gujranwala | 2,518  | 38,502,450  | 3.2            
+   Hyderabad  | 2,206  | 35,478,447  | 3.8            
+   Sialkot    | 2,094  | 35,070,840  | 3.7            
+   Quetta     | 1,114  | 18,415,666  | 5.1            
+
+====================================================================================
+REPORT 6: Customer segments (Recency, Frequency, Monetary) → saved with $merge into customer_segments
+====================================================================================
+   segment  | customers | avgOrders | avgSpent | totalSpent 
+   ---------+-----------+-----------+----------+------------
+   Champion | 2,029     | 12.4      | 200,724  | 407,268,072
+   Loyal    | 2,018     | 6.9       | 107,439  | 216,812,114
+   At risk  | 890       | 6.4       | 105,153  | 93,586,358 
+   Inactive | 3,250     | 1.6       | 25,671   | 83,429,568 
+   Recent   | 1,071     | 2         | 31,374   | 33,601,756 
+   customer_segments holds 9258 customers; marketing can query it directly.
+
+====================================================================================
+REPORT 7: Reorder report: stock left vs sales speed over the last 30 days
+====================================================================================
+   11 products sold in the last 30 days are already OUT of stock (order now).
+   Still in stock but will run out within 14 days:
+   sku          | name                          | onHand | sold30d | daysOfStockLeft
+   -------------+-------------------------------+--------+---------+----------------
+   SKU-FA-11154 | Gul Ahmed Lawn Suit Air       | 1      | 12      | 2.5            
+   SKU-GR-12147 | Coca-Cola Green Tea Elite 29  | 1      | 12      | 2.5            
+   SKU-EL-11153 | Anker USB-C Hub Max           | 1      | 11      | 2.7            
+   SKU-BS-10749 | Deer Geometry Box Style 24    | 2      | 20      | 3              
+   SKU-GR-11975 | Shan Coffee Jar Elite 59      | 1      | 10      | 3              
+   SKU-GR-10234 | Coca-Cola Juice Pack Air 93   | 1      | 9       | 3.3            
+   SKU-BE-10465 | Nivea Serum Lite 44           | 1      | 7       | 4.3            
+   SKU-GR-12498 | Dalda Cooking Oil 5L Prime 60 | 3      | 15      | 6              
+   SKU-FA-11169 | Bata Formal Shoes Air 89      | 2      | 9       | 6.7            
+   SKU-BS-11777 | Deer Colour Pencils Plus      | 1      | 4       | 7.5            
+
+====================================================================================
+REPORT 8: Review quality by category: average stars and share of 1–2 star reviews
+====================================================================================
+   category       | reviews | avgStars | negative%
+   ---------------+---------+----------+----------
+   cycling        | 105     | 3.9      | 7.6      
+   laptops        | 172     | 3.9      | 2.9      
+   cricket        | 453     | 3.9      | 1.3      
+   women-clothing | 1,705   | 3.9      | 2.6      
+   snacks         | 3,694   | 4.0      | 2.3      
+   decor          | 251     | 4.0      | 3.2      
+   fragrances     | 455     | 4.0      | 2.2      
+   men-clothing   | 1,262   | 4.0      | 1.9      
+
+====================================================================================
+REPORT 9: Price bands of the active catalogue — $bucket
+====================================================================================
+   priceBand        | products | avgDiscountPct
+   -----------------+----------+---------------
+   0 – 1,000        | 741      | 6.7           
+   1,000 – 5,000    | 860      | 5.9           
+   5,000 – 20,000   | 464      | 6.7           
+   20,000 – 50,000  | 180      | 6.8           
+   50,000 – 150,000 | 131      | 5.6           
+   150,000 +        | 77       | 5.8           
+
+====================================================================================
+REPORT 10: Admin dashboard (last 30 days) in ONE query — $facet
+====================================================================================
+   Orders: 3,663 | delivered revenue: PKR 41,627,697 | unique customers: 2,778
+   By status:  Delivered 2868 | Cancelled 309 | Shipped 169 | Returned 137 | Confirmed 129 | Pending 51
+   Top cities: Karachi 866 | Lahore 782 | Islamabad 375
+   Coupons:    no coupon 3041 | with coupon 622
+   Inventory:  171,635 units worth PKR 1,557,871,980 at list price; 16 products out of stock

@@ -1,0 +1,1002 @@
+[
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df42"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30888e"
+    },
+    "sku": "SKU-SP-10000",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "131"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1722297600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df43"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30888f"
+    },
+    "sku": "SKU-GR-10001",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "108"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1719100800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df44"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308890"
+    },
+    "sku": "SKU-HK-10002",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "53"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1723161600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df45"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308891"
+    },
+    "sku": "SKU-BE-10003",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "54"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1723852800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df46"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308892"
+    },
+    "sku": "SKU-FA-10004",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "63"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1722124800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df47"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308893"
+    },
+    "sku": "SKU-EL-10005",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "57"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1730592000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df48"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308894"
+    },
+    "sku": "SKU-HK-10006",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "114"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1720742400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df49"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308895"
+    },
+    "sku": "SKU-EL-10007",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "46"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1730246400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4a"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308896"
+    },
+    "sku": "SKU-EL-10008",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "13"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1721433600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4b"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308897"
+    },
+    "sku": "SKU-SP-10009",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "123"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1728172800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4c"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308898"
+    },
+    "sku": "SKU-HK-10010",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "100"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1729296000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4d"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee308899"
+    },
+    "sku": "SKU-EL-10011",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "118"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1732406400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4e"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889a"
+    },
+    "sku": "SKU-HK-10012",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "56"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1719273600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df4f"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889b"
+    },
+    "sku": "SKU-BS-10013",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "102"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1734307200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df50"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889c"
+    },
+    "sku": "SKU-BE-10014",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "57"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1720224000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df51"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889d"
+    },
+    "sku": "SKU-BE-10015",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "129"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1732406400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df52"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889e"
+    },
+    "sku": "SKU-EL-10016",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "145"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1728777600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df53"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee30889f"
+    },
+    "sku": "SKU-GR-10017",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "116"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1720137600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df54"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a0"
+    },
+    "sku": "SKU-GR-10018",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "66"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1733702400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df55"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a1"
+    },
+    "sku": "SKU-EL-10019",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "68"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1720656000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df56"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a2"
+    },
+    "sku": "SKU-EL-10020",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "145"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1719619200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df57"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a3"
+    },
+    "sku": "SKU-HK-10021",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "57"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1722643200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df58"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a4"
+    },
+    "sku": "SKU-FA-10022",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "145"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1729641600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df59"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a5"
+    },
+    "sku": "SKU-BE-10023",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "96"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1733961600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5a"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a6"
+    },
+    "sku": "SKU-BS-10024",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "106"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1730160000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5b"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a7"
+    },
+    "sku": "SKU-BS-10025",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "81"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1733529600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5c"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a8"
+    },
+    "sku": "SKU-HK-10026",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "84"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1719273600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5d"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088a9"
+    },
+    "sku": "SKU-GR-10027",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "147"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1721779200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5e"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088aa"
+    },
+    "sku": "SKU-BE-10028",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "127"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1723248000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df5f"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088ab"
+    },
+    "sku": "SKU-EL-10029",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "38"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1727654400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df60"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088ac"
+    },
+    "sku": "SKU-BS-10030",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "115"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1733356800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df61"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088ad"
+    },
+    "sku": "SKU-EL-10031",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "57"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1718668800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df62"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088ae"
+    },
+    "sku": "SKU-EL-10032",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "15"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1729900800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df63"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088af"
+    },
+    "sku": "SKU-BE-10033",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "129"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1733961600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df64"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b0"
+    },
+    "sku": "SKU-BE-10034",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "34"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1725235200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df65"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b1"
+    },
+    "sku": "SKU-HK-10035",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "120"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1731542400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df66"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b2"
+    },
+    "sku": "SKU-EL-10036",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "15"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1725235200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df67"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b3"
+    },
+    "sku": "SKU-BE-10037",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "124"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1724457600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df68"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b4"
+    },
+    "sku": "SKU-BS-10038",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "51"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1730592000000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df69"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b5"
+    },
+    "sku": "SKU-FA-10039",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "103"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1721865600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6a"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b6"
+    },
+    "sku": "SKU-FA-10040",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "74"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1725580800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6b"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b7"
+    },
+    "sku": "SKU-BE-10041",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "40"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1724889600000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6c"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b8"
+    },
+    "sku": "SKU-HK-10042",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "70"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1721779200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6d"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088b9"
+    },
+    "sku": "SKU-SP-10043",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "134"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1728691200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6e"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088ba"
+    },
+    "sku": "SKU-FA-10044",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "142"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1721174400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df6f"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088bb"
+    },
+    "sku": "SKU-BS-10045",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "78"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1729123200000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df70"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088bc"
+    },
+    "sku": "SKU-EL-10046",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "78"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1718582400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df71"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088bd"
+    },
+    "sku": "SKU-BE-10047",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "89"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1725062400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df72"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088be"
+    },
+    "sku": "SKU-HK-10048",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "61"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1722556800000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  },
+  {
+    "_id": {
+      "$oid": "6b2954393d6c3009ee31df73"
+    },
+    "productId": {
+      "$oid": "6b29542a3d6c3009ee3088bf"
+    },
+    "sku": "SKU-EL-10049",
+    "type": "IN",
+    "qty": {
+      "$numberInt": "100"
+    },
+    "at": {
+      "$date": {
+        "$numberLong": "1731974400000"
+      }
+    },
+    "ref": "OPENING",
+    "note": "Opening stock"
+  }
+]

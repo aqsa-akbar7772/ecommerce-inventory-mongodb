@@ -1,0 +1,7 @@
+data/categories.sample.json (31 docs)
+data/customers.sample.json (50 docs)
+data/products.sample.json (50 docs)
+data/orders.sample.json (50 docs)
+data/reviews.sample.json (50 docs)
+data/stock_movements.sample.json (50 docs)
+data/dataset_summary.json

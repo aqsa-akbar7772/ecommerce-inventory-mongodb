@@ -1,0 +1,218 @@
+Standalone server: multi-step operations run in order with manual rollback.
+
+########################################################################
+# CREATE
+########################################################################
+
+>> insertOne customer
+ObjectId('6b29555aa7ec313d7f6539a1')
+
+>> addProduct x2 (product + opening stock movement)
+[
+  ObjectId('6b29555aa7ec313d7f6539a2'),
+  ObjectId('6b29555aa7ec313d7f6539a4')
+]
+
+>> placeOrder → totals
+{
+  orderNo: 'ORD-2026-900001',
+  totals: {
+    subtotal: 14400,
+    discount: 1440,
+    shippingFee: 0,
+    grandTotal: 12960
+  },
+  items: [
+    '2 x Audionic Airbud 550 Wireless Earbuds @ 5850',
+    '3 x Dollar Notebook Pack of 5 @ 900'
+  ]
+}
+
+>> placeOrder for 10 earbuds (only 3 left) is refused: Not enough stock for SKU-EL-99001
+
+>> notebook stock unchanged after the refused order (rollback worked)
+{
+  stock: {
+    onHand: 47
+  }
+}
+
+########################################################################
+# READ
+########################################################################
+
+>> product page by SKU (unique index)
+{
+  stock: {
+    onHand: 3
+  },
+  rating: {
+    avg: 0,
+    count: 0
+  },
+  name: 'Audionic Airbud 550 Wireless Earbuds',
+  price: 6500,
+  discountPct: 10
+}
+
+>> customer's orders, newest first
+[
+  {
+    orderNo: 'ORD-2026-900001',
+    totals: {
+      grandTotal: 12960
+    },
+    status: 'Confirmed'
+  }
+]
+
+>> all sub-categories of Electronics (ancestors array)
+[
+  'Mobile Phones',
+  'Laptops',
+  'Audio & Headphones',
+  'Televisions',
+  'Computer Accessories'
+]
+
+>> count active products in Audio
+169
+
+########################################################################
+# UPDATE
+########################################################################
+
+>> pipeline update: add Office address as the new default
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+>> $addToSet tags (no duplicates) and $pull one tag
+[
+  UpdateResult {
+    acknowledged: true,
+    insertedId: null,
+    matchedCount: 1,
+    modifiedCount: 1,
+    upsertedCount: 0
+  },
+  UpdateResult {
+    acknowledged: true,
+    insertedId: null,
+    matchedCount: 1,
+    modifiedCount: 1,
+    upsertedCount: 0
+  }
+]
+
+>> restock 20 earbuds (PO-DEMO-1) → new stock on hand
+23
+
+>> ship and deliver order
+[
+  UpdateResult {
+    acknowledged: true,
+    insertedId: null,
+    matchedCount: 1,
+    modifiedCount: 1,
+    upsertedCount: 0
+  },
+  UpdateResult {
+    acknowledged: true,
+    insertedId: null,
+    matchedCount: 1,
+    modifiedCount: 1,
+    upsertedCount: 0
+  }
+]
+
+>> updateMany: +5% on the demo products (pipeline with $round, keeps int)
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 2,
+  modifiedCount: 2,
+  upsertedCount: 0
+}
+
+>> addReview → product rating summary
+{
+  rating: {
+    avg: 5,
+    count: 1
+  },
+  recentReviews: [
+    {
+      customerName: 'Ayesha Siddiqui',
+      rating: 5,
+      title: 'Excellent!',
+      at: ISODate('2026-12-21T16:35:39.050Z')
+    }
+  ]
+}
+
+>> review of a product she never bought is refused: Only customers who received the product can review it
+
+>> upsert a new category (insert if missing)
+{
+  acknowledged: true,
+  insertedId: 'gaming',
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 1
+}
+
+########################################################################
+# DELETE
+########################################################################
+
+>> place then cancel a second order
+ORD-2026-900002
+
+>> notebook stock after cancel (back to 47)
+{
+  stock: {
+    onHand: 47
+  }
+}
+
+>> deleteReview + recompute rating
+1
+
+>> rating after delete
+{
+  rating: {
+    avg: 0,
+    count: 0
+  },
+  recentReviews: []
+}
+
+>> soft delete: deactivate customer
+{
+  acknowledged: true,
+  insertedId: null,
+  matchedCount: 1,
+  modifiedCount: 1,
+  upsertedCount: 0
+}
+
+>> hard delete of a sold product is refused: Product has orders – deactivate it instead
+
+>> hard delete of an unsold product
+{
+  movements: 1,
+  products: 1
+}
+
+>> deleteOne the demo category
+{
+  acknowledged: true,
+  deletedCount: 1
+}
+
+Demo records kept for Compass: customer 'Ayesha Siddiqui', products SKU-EL-99001 and SKU-BS-99002 (removed on next run).

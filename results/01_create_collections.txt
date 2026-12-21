@@ -1,0 +1,15 @@
+shopDB recreated
+
+Collections:
+  products         validator: $and  (strict)
+  customers        validator: $jsonSchema  (strict)
+  reviews          validator: $jsonSchema  (strict)
+  orders           validator: $and  (strict)
+  categories       validator: $jsonSchema  (strict)
+  stock_movements  validator: $and  (strict)
+
+Unique indexes:
+  customers.uq_customer_email  {"email":1}
+  products.uq_product_sku  {"sku":1}
+  orders.uq_order_no  {"orderNo":1}
+  reviews.uq_review_product_customer  {"productId":1,"customerId":1}

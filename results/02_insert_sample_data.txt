@@ -1,0 +1,8 @@
+Inserting...
+  categories       31
+  customers        12,000
+  products         2,500
+  orders           60,000
+  reviews          25,232
+  stock_movements  122,321
+Done in 5.6 s

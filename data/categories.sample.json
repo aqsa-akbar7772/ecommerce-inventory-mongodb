@@ -1,0 +1,329 @@
+[
+  {
+    "_id": "accessories",
+    "name": "Computer Accessories",
+    "parent": "electronics",
+    "ancestors": [
+      "electronics"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "audio",
+    "name": "Audio & Headphones",
+    "parent": "electronics",
+    "ancestors": [
+      "electronics"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "beauty",
+    "name": "Beauty & Personal Care",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "beverages",
+    "name": "Beverages",
+    "parent": "grocery",
+    "ancestors": [
+      "grocery"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "books",
+    "name": "Books",
+    "parent": "books-stationery",
+    "ancestors": [
+      "books-stationery"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "books-stationery",
+    "name": "Books & Stationery",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "cookware",
+    "name": "Cookware",
+    "parent": "home-kitchen",
+    "ancestors": [
+      "home-kitchen"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "cricket",
+    "name": "Cricket",
+    "parent": "sports",
+    "ancestors": [
+      "sports"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "cycling",
+    "name": "Cycling",
+    "parent": "sports",
+    "ancestors": [
+      "sports"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "decor",
+    "name": "Home Decor",
+    "parent": "home-kitchen",
+    "ancestors": [
+      "home-kitchen"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "electronics",
+    "name": "Electronics",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "fashion",
+    "name": "Fashion",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "fitness",
+    "name": "Fitness Equipment",
+    "parent": "sports",
+    "ancestors": [
+      "sports"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "footwear",
+    "name": "Footwear",
+    "parent": "fashion",
+    "ancestors": [
+      "fashion"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "fragrances",
+    "name": "Fragrances",
+    "parent": "beauty",
+    "ancestors": [
+      "beauty"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "furniture",
+    "name": "Furniture",
+    "parent": "home-kitchen",
+    "ancestors": [
+      "home-kitchen"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "grocery",
+    "name": "Grocery",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "haircare",
+    "name": "Haircare",
+    "parent": "beauty",
+    "ancestors": [
+      "beauty"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "home-kitchen",
+    "name": "Home & Kitchen",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "kitchen-appliances",
+    "name": "Kitchen Appliances",
+    "parent": "home-kitchen",
+    "ancestors": [
+      "home-kitchen"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "laptops",
+    "name": "Laptops",
+    "parent": "electronics",
+    "ancestors": [
+      "electronics"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "men-clothing",
+    "name": "Men's Clothing",
+    "parent": "fashion",
+    "ancestors": [
+      "fashion"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "mobiles",
+    "name": "Mobile Phones",
+    "parent": "electronics",
+    "ancestors": [
+      "electronics"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "skincare",
+    "name": "Skincare",
+    "parent": "beauty",
+    "ancestors": [
+      "beauty"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "snacks",
+    "name": "Snacks",
+    "parent": "grocery",
+    "ancestors": [
+      "grocery"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "sports",
+    "name": "Sports & Outdoors",
+    "parent": null,
+    "ancestors": [],
+    "level": {
+      "$numberInt": "1"
+    }
+  },
+  {
+    "_id": "staples",
+    "name": "Rice, Flour & Pulses",
+    "parent": "grocery",
+    "ancestors": [
+      "grocery"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "stationery",
+    "name": "Stationery",
+    "parent": "books-stationery",
+    "ancestors": [
+      "books-stationery"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "tv",
+    "name": "Televisions",
+    "parent": "electronics",
+    "ancestors": [
+      "electronics"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "watches",
+    "name": "Watches",
+    "parent": "fashion",
+    "ancestors": [
+      "fashion"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  },
+  {
+    "_id": "women-clothing",
+    "name": "Women's Clothing",
+    "parent": "fashion",
+    "ancestors": [
+      "fashion"
+    ],
+    "level": {
+      "$numberInt": "2"
+    }
+  }
+]

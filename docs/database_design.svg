@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="815" viewBox="0 0 1800 815" font-family="Inter, DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="many" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M11,6 L1,1 M11,6 L1,11 M11,6 L1,6" stroke="#333" stroke-width="1.3" fill="none"/></marker><marker id="one" viewBox="0 0 12 12" refX="1" refY="6" markerWidth="12" markerHeight="12" orient="auto"><path d="M4,1 L4,11 M7,1 L7,11" stroke="#333" stroke-width="1.3"/></marker></defs>
+<path d="M420,100 L680,100" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1060,100 L1320,100" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1060,370 L1320,370" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M870.0,363 L870.0,480" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M420,330 L560,330 L560,540 L680,540" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M1060,540 L1260,540 L1260,490 L1320,490" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="6 4" marker-start="url(#one)" marker-end="url(#many)"/>
+<path d="M400,460 L400,795 L1760,795 L1760,100 L1700,100" fill="none" stroke="#333" stroke-width="1.5"  marker-start="url(#one)" marker-end="url(#many)"/>
+<rect x="40" y="40" width="380" height="133" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M40,70 V46 Q40,40 46,40 H414 Q420,40 420,46 V70 Z" fill="#e1d5e7" stroke="#555" stroke-width="1.2"/>
+<text x="230.0" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#222">categories</text>
+<text x="48" y="84" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : string slug e.g. &#x27;mobiles&#x27;</tspan></text>
+<text x="412" y="84" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="41" y="89" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="103" font-size="11.5" fill="#222"><tspan font-weight="700">name</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="122" font-size="11.5" fill="#222"><tspan font-weight="700">parent</tspan><tspan fill="#555"> : string → categories._id (tree)</tspan></text>
+<text x="412" y="122" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="41" y="127" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="141" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">ancestors[ ]</tspan><tspan fill="#555"> : path, e.g. [&#x27;electronics&#x27;]</tspan></text>
+<text x="412" y="141" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="48" y="160" font-size="11.5" fill="#222"><tspan font-weight="700">level</tspan><tspan fill="#555"> : int 1–3</tspan></text>
+<rect x="40" y="270" width="380" height="190" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M40,300 V276 Q40,270 46,270 H414 Q420,270 420,276 V300 Z" fill="#ffe6cc" stroke="#555" stroke-width="1.2"/>
+<text x="230.0" y="290" text-anchor="middle" font-size="15" font-weight="700" fill="#222">customers</text>
+<text x="48" y="314" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="412" y="314" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="41" y="319" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="333" font-size="11.5" fill="#222"><tspan font-weight="700">name</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="48" y="352" font-size="11.5" fill="#222"><tspan font-weight="700">email</tspan><tspan fill="#555"> : string lower-case</tspan></text>
+<text x="412" y="352" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<rect x="41" y="357" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="371" font-size="11.5" fill="#222"><tspan font-weight="700">phone</tspan><tspan fill="#555"> : string 03XX-XXXXXXX</tspan></text>
+<text x="48" y="390" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">addresses[ ]</tspan><tspan fill="#555"> : { label, line1, city, province, isDefault } ≤5</tspan></text>
+<text x="412" y="390" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="41" y="395" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="409" font-size="11.5" fill="#222"><tspan font-weight="700">tier</tspan><tspan fill="#555"> : enum Bronze/Silver/Gold/Platinum</tspan></text>
+<text x="48" y="428" font-size="11.5" fill="#222"><tspan font-weight="700">isActive</tspan><tspan fill="#555"> : bool (soft delete)</tspan></text>
+<rect x="41" y="433" width="378" height="19" fill="#fafafa"/>
+<text x="48" y="447" font-size="11.5" fill="#222"><tspan font-weight="700">createdAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="680" y="40" width="380" height="323" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M680,70 V46 Q680,40 686,40 H1054 Q1060,40 1060,46 V70 Z" fill="#d5e8d4" stroke="#555" stroke-width="1.2"/>
+<text x="870.0" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#222">products</text>
+<text x="688" y="84" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1052" y="84" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="681" y="89" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="103" font-size="11.5" fill="#222"><tspan font-weight="700">sku</tspan><tspan fill="#555"> : string SKU-XX-#####</tspan></text>
+<text x="1052" y="103" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<text x="688" y="122" font-size="11.5" fill="#222"><tspan font-weight="700">name</tspan><tspan fill="#555"> : string</tspan></text>
+<rect x="681" y="127" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="141" font-size="11.5" fill="#222"><tspan font-weight="700">brand</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="688" y="160" font-size="11.5" fill="#222"><tspan font-weight="700">categoryId</tspan><tspan fill="#555"> : string → categories</tspan></text>
+<text x="1052" y="160" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="681" y="165" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="179" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">categoryPath[ ]</tspan><tspan fill="#555"> : [&#x27;electronics&#x27;,&#x27;mobiles&#x27;] copy</tspan></text>
+<text x="1052" y="179" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="198" font-size="11.5" fill="#222"><tspan font-weight="700">price</tspan><tspan fill="#555"> : int PKR ≥ 1</tspan></text>
+<rect x="681" y="203" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="217" font-size="11.5" fill="#222"><tspan font-weight="700">discountPct</tspan><tspan fill="#555"> : int 0–70</tspan></text>
+<text x="688" y="236" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">specs[ ]</tspan><tspan fill="#555"> : { k, v } attribute pattern</tspan></text>
+<text x="1052" y="236" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="241" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="255" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">tags[ ]</tspan><tspan fill="#555"> : string, unique items</tspan></text>
+<text x="1052" y="255" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="274" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">stock</tspan><tspan fill="#555"> : { onHand ≥ 0, reserved ≤ onHand, reorderLevel }</tspan></text>
+<text x="1052" y="274" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="279" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="293" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">rating</tspan><tspan fill="#555"> : { avg, count } summary</tspan></text>
+<text x="1052" y="293" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="312" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">recentReviews[ ]</tspan><tspan fill="#555"> : 3 newest reviews (subset)</tspan></text>
+<text x="1052" y="312" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="317" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="331" font-size="11.5" fill="#222"><tspan font-weight="700">isActive</tspan><tspan fill="#555"> : bool</tspan></text>
+<text x="688" y="350" font-size="11.5" fill="#222"><tspan font-weight="700">createdAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="680" y="480" width="380" height="285" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M680,510 V486 Q680,480 686,480 H1054 Q1060,480 1060,486 V510 Z" fill="#f8cecc" stroke="#555" stroke-width="1.2"/>
+<text x="870.0" y="500" text-anchor="middle" font-size="15" font-weight="700" fill="#222">orders</text>
+<text x="688" y="524" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1052" y="524" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="681" y="529" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="543" font-size="11.5" fill="#222"><tspan font-weight="700">orderNo</tspan><tspan fill="#555"> : string ORD-YYYY-######</tspan></text>
+<text x="1052" y="543" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<text x="688" y="562" font-size="11.5" fill="#222"><tspan font-weight="700">customerId</tspan><tspan fill="#555"> : ObjectId → customers</tspan></text>
+<text x="1052" y="562" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="681" y="567" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="581" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">customer</tspan><tspan fill="#555"> : { name, email } snapshot</tspan></text>
+<text x="1052" y="581" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="600" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">items[ ]</tspan><tspan fill="#555"> : { productId, sku, name, unitPrice, qty, lineTotal }</tspan></text>
+<text x="1052" y="600" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="605" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="619" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">totals</tspan><tspan fill="#555"> : { subtotal, discount, shippingFee, grandTotal }</tspan></text>
+<text x="1052" y="619" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="638" font-size="11.5" fill="#222"><tspan font-weight="700">coupon</tspan><tspan fill="#555"> : string (optional)</tspan></text>
+<rect x="681" y="643" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="657" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">shippingAddress</tspan><tspan fill="#555"> : { line1, city, province } copy</tspan></text>
+<text x="1052" y="657" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<text x="688" y="676" font-size="11.5" fill="#222" font-style="italic"><tspan font-weight="700">payment</tspan><tspan fill="#555"> : { method, status }</tspan></text>
+<text x="1052" y="676" text-anchor="end" font-size="11" font-weight="700" fill="#82b366">[E]</text>
+<rect x="681" y="681" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="695" font-size="11.5" fill="#222"><tspan font-weight="700">status</tspan><tspan fill="#555"> : enum Pending … Delivered/Cancelled/Returned</tspan></text>
+<text x="688" y="714" font-size="11.5" fill="#222"><tspan font-weight="700">placedAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="681" y="719" width="378" height="19" fill="#fafafa"/>
+<text x="688" y="733" font-size="11.5" fill="#222"><tspan font-weight="700">deliveredAt</tspan><tspan fill="#555"> : date (optional)</tspan></text>
+<text x="688" y="752" font-size="11.5" fill="#222"><tspan font-weight="700">updatedAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="1320" y="40" width="380" height="228" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1320,70 V46 Q1320,40 1326,40 H1694 Q1700,40 1700,46 V70 Z" fill="#dae8fc" stroke="#555" stroke-width="1.2"/>
+<text x="1510.0" y="60" text-anchor="middle" font-size="15" font-weight="700" fill="#222">reviews</text>
+<text x="1328" y="84" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1692" y="84" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="1321" y="89" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="103" font-size="11.5" fill="#222"><tspan font-weight="700">productId</tspan><tspan fill="#555"> : ObjectId → products</tspan></text>
+<text x="1692" y="103" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="1328" y="122" font-size="11.5" fill="#222"><tspan font-weight="700">customerId</tspan><tspan fill="#555"> : ObjectId → customers</tspan></text>
+<text x="1692" y="122" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="1321" y="127" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="141" font-size="11.5" fill="#222"><tspan font-weight="700">(productId, customerId)</tspan><tspan fill="#555"> : one review per buyer</tspan></text>
+<text x="1692" y="141" text-anchor="end" font-size="11" font-weight="700" fill="#9673a6">[UQ]</text>
+<text x="1328" y="160" font-size="11.5" fill="#222"><tspan font-weight="700">orderId</tspan><tspan fill="#555"> : ObjectId → orders</tspan></text>
+<text x="1692" y="160" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<rect x="1321" y="165" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="179" font-size="11.5" fill="#222"><tspan font-weight="700">customerName</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="1328" y="198" font-size="11.5" fill="#222"><tspan font-weight="700">rating</tspan><tspan fill="#555"> : int 1–5</tspan></text>
+<rect x="1321" y="203" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="217" font-size="11.5" fill="#222"><tspan font-weight="700">title / comment</tspan><tspan fill="#555"> : string</tspan></text>
+<text x="1328" y="236" font-size="11.5" fill="#222"><tspan font-weight="700">verifiedPurchase</tspan><tspan fill="#555"> : bool</tspan></text>
+<rect x="1321" y="241" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="255" font-size="11.5" fill="#222"><tspan font-weight="700">createdAt</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="1320" y="330" width="380" height="190" rx="6" fill="#fff" stroke="#555" stroke-width="1.2"/>
+<path d="M1320,360 V336 Q1320,330 1326,330 H1694 Q1700,330 1700,336 V360 Z" fill="#fff2cc" stroke="#555" stroke-width="1.2"/>
+<text x="1510.0" y="350" text-anchor="middle" font-size="15" font-weight="700" fill="#222">stock_movements</text>
+<text x="1328" y="374" font-size="11.5" fill="#222"><tspan font-weight="700">_id</tspan><tspan fill="#555"> : ObjectId</tspan></text>
+<text x="1692" y="374" text-anchor="end" font-size="11" font-weight="700" fill="#b85450">[PK]</text>
+<rect x="1321" y="379" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="393" font-size="11.5" fill="#222"><tspan font-weight="700">productId</tspan><tspan fill="#555"> : ObjectId → products</tspan></text>
+<text x="1692" y="393" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="1328" y="412" font-size="11.5" fill="#222"><tspan font-weight="700">sku</tspan><tspan fill="#555"> : string</tspan></text>
+<rect x="1321" y="417" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="431" font-size="11.5" fill="#222"><tspan font-weight="700">type</tspan><tspan fill="#555"> : enum IN / OUT / RETURN / ADJUST</tspan></text>
+<text x="1328" y="450" font-size="11.5" fill="#222"><tspan font-weight="700">qty</tspan><tspan fill="#555"> : int ≠ 0 (OUT &lt; 0, IN &gt; 0)</tspan></text>
+<rect x="1321" y="455" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="469" font-size="11.5" fill="#222"><tspan font-weight="700">ref</tspan><tspan fill="#555"> : orderNo / PO number</tspan></text>
+<text x="1692" y="469" text-anchor="end" font-size="11" font-weight="700" fill="#6c8ebf">[FK]</text>
+<text x="1328" y="488" font-size="11.5" fill="#222"><tspan font-weight="700">note</tspan><tspan fill="#555"> : string</tspan></text>
+<rect x="1321" y="493" width="378" height="19" fill="#fafafa"/>
+<text x="1328" y="507" font-size="11.5" fill="#222"><tspan font-weight="700">at</tspan><tspan fill="#555"> : date</tspan></text>
+<rect x="482.2" y="82.0" width="135.60000000000002" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="550.0" y="96.0" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="550.0" y="112.0" text-anchor="middle" font-size="11" fill="#333">products.categoryId</text>
+<rect x="1128.6" y="82.0" width="122.80000000000001" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="1190.0" y="96.0" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="1190.0" y="112.0" text-anchor="middle" font-size="11" fill="#333">reviews.productId</text>
+<rect x="1103.0" y="352.0" width="174.0" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="1190.0" y="366.0" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="1190.0" y="382.0" text-anchor="middle" font-size="11" fill="#333">stock_movements.productId</text>
+<rect x="792.6" y="403.5" width="154.8" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="870.0" y="417.5" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="870.0" y="433.5" text-anchor="middle" font-size="11" fill="#333">orders.items.productId</text>
+<rect x="498.6" y="417.0" width="122.80000000000001" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="560.0" y="431.0" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="560.0" y="447.0" text-anchor="middle" font-size="11" fill="#333">orders.customerId</text>
+<rect x="1111.4" y="522.0" width="97.2" height="36" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="1160.0" y="536.0" text-anchor="middle" font-size="11" fill="#333">1 : N</text>
+<text x="1160.0" y="552.0" text-anchor="middle" font-size="11" fill="#333">ref = orderNo</text>
+<rect x="993.0" y="785.0" width="174.0" height="20" rx="3" fill="#fff" stroke="#bbb" stroke-width="0.6"/>
+<text x="1080.0" y="799.0" text-anchor="middle" font-size="11" fill="#333">1 : N  reviews.customerId</text>
+<rect x="40" y="500" width="340" height="140" rx="6" fill="#f5f5f5" stroke="#999"/><text x="52" y="522" font-size="13" font-weight="700">Legend</text>
+<text x="52" y="544" font-size="11.5" font-weight="700" fill="#b85450">[PK]</text><text x="88" y="544" font-size="11.5" fill="#333">primary key (_id)</text>
+<text x="52" y="563" font-size="11.5" font-weight="700" fill="#6c8ebf">[FK]</text><text x="88" y="563" font-size="11.5" fill="#333">reference to another collection</text>
+<text x="52" y="582" font-size="11.5" font-weight="700" fill="#9673a6">[UQ]</text><text x="88" y="582" font-size="11.5" fill="#333">unique index (no duplicates)</text>
+<text x="52" y="601" font-size="11.5" font-weight="700" fill="#82b366">[E]</text><text x="88" y="601" font-size="11.5" fill="#333">embedded document / array</text>
+<text x="52" y="620" font-size="11.5" font-weight="700" fill="#666666">•</text><text x="88" y="620" font-size="11.5" fill="#333">$jsonSchema + $expr validation on all 6 collections</text>
+<text x="40" y="680" font-size="17" font-weight="700" fill="#222">E-commerce &amp; Inventory Management</text><text x="40" y="701" font-size="13" fill="#444">MongoDB database design — shopDB</text>
+<text x="40" y="728" font-size="12" fill="#444">Snapshots (customer, address, item price)</text>
+<text x="40" y="745" font-size="12" fill="#444">are copied into each order on purpose:</text>
+<text x="40" y="762" font-size="12" fill="#444">an old order must never change.</text>
+</svg>

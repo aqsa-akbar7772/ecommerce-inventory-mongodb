@@ -1,0 +1,315 @@
+{
+  "workload": [
+    {
+      "id": "P1",
+      "title": "My orders: busiest customer, newest first"
+    },
+    {
+      "id": "P2",
+      "title": "Admin queue: Pending orders, oldest first"
+    },
+    {
+      "id": "P3",
+      "title": "Orders with best-seller in last 90 days"
+    },
+    {
+      "id": "P4",
+      "title": "Monthly delivered revenue 2026 (aggregate)"
+    },
+    {
+      "id": "P5",
+      "title": "Electronics 20k–80k, cheapest 20"
+    },
+    {
+      "id": "P6",
+      "title": "Spec filter: RAM ≥ 8 GB AND storage ≥ 256 GB"
+    },
+    {
+      "id": "P7",
+      "title": "Product page: 10 newest reviews"
+    },
+    {
+      "id": "P8",
+      "title": "Stock ledger: 20 latest movements of best-seller"
+    },
+    {
+      "id": "P9",
+      "title": "COVERED: order dates of busiest customer"
+    },
+    {
+      "id": "P10",
+      "title": "Search 'wireless earbuds' ($regex → $text)"
+    }
+  ],
+  "before": {
+    "P1": {
+      "plan": "SORT <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 31,
+      "keysExamined": 0,
+      "docsExamined": 60002,
+      "ms": 39
+    },
+    "P2": {
+      "plan": "SORT <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 227,
+      "keysExamined": 0,
+      "docsExamined": 60002,
+      "ms": 50
+    },
+    "P3": {
+      "plan": "SORT <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 37,
+      "keysExamined": 0,
+      "docsExamined": 60002,
+      "ms": 65
+    },
+    "P4": {
+      "plan": "GROUP <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 12,
+      "keysExamined": 0,
+      "docsExamined": 60002,
+      "ms": 159
+    },
+    "P5": {
+      "plan": "SORT <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 20,
+      "keysExamined": 0,
+      "docsExamined": 2502,
+      "ms": 4
+    },
+    "P6": {
+      "plan": "COLLSCAN",
+      "collscan": true,
+      "nReturned": 100,
+      "keysExamined": 0,
+      "docsExamined": 2502,
+      "ms": 5
+    },
+    "P7": {
+      "plan": "SORT <- FETCH <- IXSCAN(uq_review_product_customer)",
+      "collscan": false,
+      "nReturned": 10,
+      "keysExamined": 70,
+      "docsExamined": 70,
+      "ms": 2
+    },
+    "P8": {
+      "plan": "SORT <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 20,
+      "keysExamined": 0,
+      "docsExamined": 122327,
+      "ms": 71
+    },
+    "P9": {
+      "plan": "SORT <- PROJECTION_SIMPLE <- COLLSCAN",
+      "collscan": true,
+      "nReturned": 31,
+      "keysExamined": 0,
+      "docsExamined": 60002,
+      "ms": 45
+    },
+    "P10": {
+      "plan": "COLLSCAN",
+      "collscan": true,
+      "nReturned": 56,
+      "keysExamined": 0,
+      "docsExamined": 2502,
+      "ms": 7
+    }
+  },
+  "after": {
+    "P1": {
+      "plan": "FETCH <- IXSCAN(ix_orders_customer_date)",
+      "collscan": false,
+      "nReturned": 31,
+      "keysExamined": 31,
+      "docsExamined": 31,
+      "ms": 2
+    },
+    "P2": {
+      "plan": "FETCH <- IXSCAN(ix_orders_status_date_total)",
+      "collscan": false,
+      "nReturned": 227,
+      "keysExamined": 227,
+      "docsExamined": 227,
+      "ms": 8
+    },
+    "P3": {
+      "plan": "FETCH <- IXSCAN(ix_orders_item_product_date)",
+      "collscan": false,
+      "nReturned": 37,
+      "keysExamined": 37,
+      "docsExamined": 37,
+      "ms": 3
+    },
+    "P4": {
+      "plan": "GROUP <- IXSCAN(ix_orders_status_date_total)",
+      "collscan": false,
+      "nReturned": 12,
+      "keysExamined": 28706,
+      "docsExamined": 0,
+      "ms": 130
+    },
+    "P5": {
+      "plan": "LIMIT <- FETCH <- IXSCAN(ix_products_category_price)",
+      "collscan": false,
+      "nReturned": 20,
+      "keysExamined": 20,
+      "docsExamined": 20,
+      "ms": 2
+    },
+    "P6": {
+      "plan": "FETCH <- IXSCAN(ix_products_specs)",
+      "collscan": false,
+      "nReturned": 100,
+      "keysExamined": 115,
+      "docsExamined": 115,
+      "ms": 3
+    },
+    "P7": {
+      "plan": "LIMIT <- FETCH <- IXSCAN(ix_reviews_product_date)",
+      "collscan": false,
+      "nReturned": 10,
+      "keysExamined": 10,
+      "docsExamined": 10,
+      "ms": 1
+    },
+    "P8": {
+      "plan": "LIMIT <- FETCH <- IXSCAN(ix_movements_product_date)",
+      "collscan": false,
+      "nReturned": 20,
+      "keysExamined": 20,
+      "docsExamined": 20,
+      "ms": 1
+    },
+    "P9": {
+      "plan": "PROJECTION_COVERED <- IXSCAN(ix_orders_customer_date)",
+      "collscan": false,
+      "nReturned": 31,
+      "keysExamined": 31,
+      "docsExamined": 0,
+      "ms": 2
+    },
+    "P10": {
+      "plan": "TEXT_MATCH(ix_products_text) <- FETCH <- OR <- IXSCAN(ix_products_text) <- IXSCAN(ix_products_text)",
+      "collscan": false,
+      "nReturned": 56,
+      "keysExamined": 131,
+      "docsExamined": 75,
+      "ms": 3
+    }
+  },
+  "design": {
+    "embMs": 19,
+    "refMs": 36,
+    "nLines": 105386,
+    "sub": 359,
+    "look": 474,
+    "maxRev": 70
+  },
+  "tuning": {
+    "tScan": {
+      "plan": "GROUP <- COLLSCAN",
+      "docs": 60002,
+      "ms": 128
+    },
+    "tPlain": {
+      "plan": "GROUP <- FETCH <- IXSCAN(tmp_status_date_only)",
+      "docs": 28706,
+      "ms": 150
+    },
+    "tCover": {
+      "plan": "GROUP <- IXSCAN(ix_orders_status_date_total)",
+      "docs": 0,
+      "ms": 132
+    },
+    "tSummary": {
+      "docs": 350,
+      "ms": 7
+    },
+    "summaryBuildMs": 316
+  },
+  "buildMs": 1351,
+  "indexes": [
+    {
+      "c": "orders",
+      "k": {
+        "customerId": 1,
+        "placedAt": -1
+      },
+      "n": "ix_orders_customer_date",
+      "why": "My Orders page (newest first)"
+    },
+    {
+      "c": "orders",
+      "k": {
+        "status": 1,
+        "placedAt": 1,
+        "totals.grandTotal": 1
+      },
+      "n": "ix_orders_status_date_total",
+      "why": "Admin order queue + COVERED monthly sales report"
+    },
+    {
+      "c": "orders",
+      "k": {
+        "items.productId": 1,
+        "placedAt": -1
+      },
+      "n": "ix_orders_item_product_date",
+      "why": "Sales history of one product (multikey on embedded items)"
+    },
+    {
+      "c": "products",
+      "k": {
+        "categoryPath": 1,
+        "price": 1
+      },
+      "n": "ix_products_category_price",
+      "why": "Category pages sorted by price (multikey on path)"
+    },
+    {
+      "c": "products",
+      "k": {
+        "specs.k": 1,
+        "specs.v": 1
+      },
+      "n": "ix_products_specs",
+      "why": "Filter by any specification (attribute pattern)"
+    },
+    {
+      "c": "products",
+      "k": {
+        "name": "text",
+        "brand": "text",
+        "tags": "text"
+      },
+      "n": "ix_products_text",
+      "why": "Search box"
+    },
+    {
+      "c": "reviews",
+      "k": {
+        "productId": 1,
+        "createdAt": -1
+      },
+      "n": "ix_reviews_product_date",
+      "why": "Reviews tab of a product page"
+    },
+    {
+      "c": "stock_movements",
+      "k": {
+        "productId": 1,
+        "at": -1
+      },
+      "n": "ix_movements_product_date",
+      "why": "Stock ledger of one product"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+ID   GROUP          WHAT                                                         EXPECTED           GOT                          RESULT
+---- -------------- ------------------------------------------------------------ ------------------ ---------------------------- ------
+T01  Duplicate      Customer registers with an email that exists                 rejected 11000     rejected 11000               PASS
+T02  Duplicate      Second product with an existing SKU                          rejected 11000     rejected 11000               PASS
+T03  Duplicate      Two orders with the same order number                        rejected 11000     rejected 11000               PASS
+T04  Duplicate      Customer reviews the same product twice                      rejected 11000     rejected 11000               PASS
+T05  Duplicate      Same tag twice in a product's tags                           rejected 121       rejected 121                 PASS
+T06  Duplicate      $addToSet with existing tags adds nothing                    tags unchanged     3 -> 3                       PASS
+T07  Invalid data   Email 'ali@mail' (no domain ending)                          rejected 121       rejected 121                 PASS
+T08  Invalid data   Phone '+92 300 1234567' (wrong format)                       rejected 121       rejected 121                 PASS
+T09  Invalid data   Price 0                                                      rejected 121       rejected 121                 PASS
+T10  Invalid data   Discount 95% (max 70%)                                       rejected 121       rejected 121                 PASS
+T11  Invalid data   Price as text '1500'                                         rejected 121       rejected 121                 PASS
+T12  Invalid data   Reserved stock greater than stock on hand ($expr)            rejected 121       rejected 121                 PASS
+T13  Invalid data   Overselling: update that makes stock negative                rejected 121       rejected 121                 PASS
+T14  Invalid data   Order line where lineTotal ≠ unitPrice × qty ($expr + $map)  rejected 121       rejected 121                 PASS
+T15  Invalid data   Subtotal ≠ sum of lines                                      rejected 121       rejected 121                 PASS
+T16  Invalid data   grandTotal ≠ subtotal − discount + shipping                  rejected 121       rejected 121                 PASS
+T17  Invalid data   Discount larger than the subtotal                            rejected 121       rejected 121                 PASS
+T18  Invalid data   Quantity 0 in an order line                                  rejected 121       rejected 121                 PASS
+T19  Invalid data   Payment method 'Bitcoin'                                     rejected 121       rejected 121                 PASS
+T20  Invalid data   Order status 'Lost'                                          rejected 121       rejected 121                 PASS
+T21  Invalid data   Review with 6 stars                                          rejected 121       rejected 121                 PASS
+T22  Invalid data   Stock movement OUT with a positive quantity ($expr)          rejected 121       rejected 121                 PASS
+T23  Invalid data   Sixth address for a customer (max 5)                         rejected 121       rejected 121                 PASS
+T24  Missing fields Order with no items (empty array)                            rejected 121       rejected 121                 PASS
+T25  Missing fields Product without a SKU                                        rejected 121       rejected 121                 PASS
+T26  Missing fields Customer without an email                                    rejected 121       rejected 121                 PASS
+T27  Missing fields Order without a shipping address                             rejected 121       rejected 121                 PASS
+T28  Missing fields $unset the price of an existing product                      rejected 121       rejected 121                 PASS
+T29  Missing fields POSITIVE CONTROL: a fully valid order is accepted            inserted           inserted                     PASS
+T30  Integrity      Every order belongs to an existing customer                  0 orphans          0 orphans                    PASS
+T31  Integrity      Every order line points to an existing product               0 orphans          0 orphans                    PASS
+T32  Integrity      Stock on hand = sum of the stock ledger, for every product   0 mismatches       0 mismatches                 PASS
+T33  Integrity      rating.count and rating.avg match the reviews collection     0 mismatches       0 mismatches                 PASS
+T34  Integrity      Delivered orders have deliveredAt after placedAt             0 bad orders       0 bad orders                 PASS
+T35  Performance    No workload query uses COLLSCAN after indexing               0 of 10            0 of 10                      PASS
+T36  Performance    Covered query P9 reads 0 documents                           0 docs             0 docs                       PASS
+T37  Performance    Documents examined by the workload fall by > 80%             > 80% less         429,913 -> 535 (-99.9%)      PASS
+T38  Performance    Daily summary answers the yearly report faster with the sam… faster & equal     128 -> 7 ms, equal=true      PASS
+T39  Performance    LIVE explain: 'my orders' uses ix_orders_customer_date       IXSCAN             IXSCAN                       PASS
+T40  Performance    LIVE: stock ledger with index vs forced COLLSCAN             index faster       64 ms vs 2 ms                PASS
+
+40 / 40 passed
+  Duplicate       6/6
+  Invalid data    17/17
+  Missing fields  6/6
+  Integrity       5/5
+  Performance     6/6

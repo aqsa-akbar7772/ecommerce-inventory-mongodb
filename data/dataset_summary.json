@@ -1,0 +1,12 @@
+{
+  "generatedBy": "scripts/02_insert_sample_data.js",
+  "seed": 77123,
+  "counts": {
+    "categories": 31,
+    "customers": 12001,
+    "products": 2502,
+    "orders": 60002,
+    "reviews": 25232,
+    "stock_movements": 122327
+  }
+}
