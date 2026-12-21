@@ -1,7 +1,11 @@
 # E-commerce & Inventory Management System — MongoDB
 
-**Course:** Advanced Database Management Systems · **Instructor:** M. Waleed Ashraf
-**Programme:** BS Artificial Intelligence · Faculty of Information Technology, The University of Faisalabad
+**Course:** Advanced Database Management Systems
+
+**Instructor:** M. Waleed Ashraf
+
+**Programme:** BS Software Engineering · Faculty of Information Technology, The University of Faisalabad
+
 **Assessment:** Project-Based Learning (PBL) — *MongoDB-Based Application Development and Optimization*
 
 This project is a MongoDB database for a Pakistani online store, similar to Daraz. It stores the product
